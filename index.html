@@ -1,0 +1,153 @@
+<!doctype html><html lang=en><head><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><meta name=theme-color content='#fbf8f1'><link rel=manifest href=manifest.webmanifest><link rel=icon href=icon-192.png><link rel=apple-touch-icon href=icon-192.png><meta name=apple-mobile-web-app-capable content=yes><meta name=apple-mobile-web-app-title content='Coin Reference'><title>Coin Hunting Reference, version 3.4</title><style>
+:root{color-scheme:light dark;--card:#fff;--hit:#fff3c4;--ink2:#3b372f;--edge:#b9ae98;--ink:#1d1b17;--muted:#6b655a;--rule:#d9d2c3;--paper:#fbf8f1;--cents:#8a4b22;--nickels:#55606a;--dimes:#2c5a87;--quarters:#2d6a45;--halves:#5d3f7c;--dollars:#86661a;--keepers:#9b2c2c;--tools:#4a4a4a}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.45 Georgia,"Noto Serif","PT Serif",serif;font-weight:400;font-variant-numeric:tabular-nums}
+main{max-width:720px;margin:0 auto;padding:12px 12px 80px}
+h1{font-weight:400;font-size:1.5rem;margin:.2em 0 .1em;letter-spacing:.01em}
+h2,h3,h4{margin:0;font-weight:400}h2{font-weight:700;font-size:1.25rem}
+b{font-weight:700}i{font-style:normal}
+p{margin:.35em 0}.sm,.o,.wy,.yy,.ct,.ur{color:var(--muted);font-size:.84rem}
+a{color:inherit;text-decoration-color:var(--edge)}
+.top p{margin:.25em 0}
+details>summary{list-style:none;cursor:pointer;padding:9px 8px 9px 28px;position:relative;border-bottom:1px solid var(--rule);min-height:44px;display:flex;align-items:center;flex-wrap:wrap;gap:0 4px}
+details>summary::-webkit-details-marker{display:none}
+details>summary::before{content:"+";position:absolute;left:8px;top:50%;transform:translateY(-50%);width:14px;text-align:center;color:var(--muted)}
+details[open]>summary::before{content:"\2212"}
+details>summary>h2{display:inline}
+.ct{margin-left:4px}.t>summary .ct,.s>summary .ct,.d>summary .ct{margin-left:auto;padding-left:8px}
+.t>summary{background:var(--card);margin-top:8px;border:1px solid var(--rule);border-left:6px solid var(--c)}
+.t>summary h2{color:var(--c)}
+.t-tools h2{font-weight:400}
+.t-cents{--c:var(--cents)}.t-nickels{--c:var(--nickels)}.t-dimes{--c:var(--dimes)}.t-quarters{--c:var(--quarters)}.t-halves{--c:var(--halves)}.t-dollars{--c:var(--dollars)}.t-keepers{--c:var(--keepers)}.t-tools{--c:var(--tools)}
+.t>.b{padding:6px 4px 10px 10px;border-left:6px solid var(--c)}
+.s>summary{color:var(--c)}.s>.b{padding:2px 0 8px 12px}
+.ti>summary{background:var(--card)}
+.d>.b{padding:0 0 4px 12px}
+.yr{font-size:1.05rem}
+.si{font-size:.92rem}
+.c,.x{margin:10px 0 12px;padding-top:2px}
+.x{border-left:2px solid var(--c);padding-left:8px}.x.u{border-left:1px dotted var(--c);margin:6px 0 6px 6px}
+.l{font-size:1rem;margin-bottom:2px}
+.g{font-size:.72rem;letter-spacing:.03em;color:var(--c);border:1px solid currentColor;border-radius:3px;padding:0 4px;white-space:nowrap;vertical-align:1px}
+.gc{color:var(--muted)}
+table.v{border-collapse:collapse;width:100%;margin:2px 0;font-size:.94rem}
+table.v td{padding:2px 0;border-bottom:1px dotted var(--rule);vertical-align:top}
+table.v td:last-child{text-align:right;padding-left:10px}
+table.v td:first-child{color:var(--ink2)}
+table.c3 td.lt{text-align:left}
+table.lg td{border:1px solid var(--rule);padding:4px;text-align:left!important;font-size:.8rem}
+ul{margin:.3em 0;padding-left:1.2em}li{margin:.2em 0}
+.tier{margin:8px 0 10px;padding:6px 8px;background:var(--card);border:1px solid var(--rule)}
+.ti li a{display:inline-block;padding:6px 0}.wy a{padding:6px 0;display:inline-block}
+.n{font-size:.92rem}
+figure{margin:8px 0}figure img{max-width:100%;height:auto;display:block;border:1px solid var(--rule)}
+figcaption{font-size:.8rem;color:var(--muted)}.ur{word-break:break-all}
+.k{margin-top:8px;font-size:.84rem;color:var(--muted)}.k textarea{display:block;width:100%;min-height:3.2em;font:inherit;font-size:.95rem;border:1px solid var(--rule);background:var(--card);padding:4px}
+.sr{position:sticky;top:0;z-index:5;background:var(--paper);padding:8px 0 6px;border-bottom:1px solid var(--rule);box-shadow:0 2px 4px rgba(0,0,0,.08)}
+.sr input{width:100%;font:inherit;font-size:1rem;padding:8px 10px;border:1px solid var(--edge);border-radius:4px;background:var(--card);color:var(--ink);min-height:44px}
+.bar{display:flex;gap:6px;align-items:center}.bar button{font:inherit;font-size:.85rem;padding:7px 9px;border:1px solid var(--edge);background:var(--card);color:var(--ink);border-radius:4px;min-height:44px;white-space:nowrap}
+#res{max-height:55vh;overflow:auto;background:var(--card);border:1px solid var(--rule);margin-top:4px;display:none}
+#res a{display:block;padding:10px;border-bottom:1px solid var(--rule);text-decoration:none;min-height:44px}
+#res .p{color:var(--muted);font-size:.78rem}#res .z{font-size:.84rem;color:var(--muted)}
+.hit>summary,.hit{background:var(--hit)!important}
+.tbtn{display:flex;gap:8px;margin:6px 0 8px;flex-wrap:wrap}.tbtn button,#totop{font:inherit;font-size:.9rem;min-height:44px;padding:8px 12px;border:1px solid var(--c,var(--edge));color:var(--c,var(--ink));background:var(--card);border-radius:6px}
+#totop{position:fixed;right:12px;bottom:16px;z-index:9;display:none;box-shadow:0 2px 6px rgba(0,0,0,.25);--c:var(--ink)}
+@media (prefers-color-scheme:dark){
+:root{--ink:#ece6da;--ink2:#d8d0c1;--muted:#a9a192;--rule:#3b372f;--paper:#15130f;--card:#201d18;--hit:#4a4020;--edge:#6b6354;
+--cents:#e8955f;--nickels:#b4bec8;--dimes:#86b6ea;--quarters:#74c993;--halves:#bea2e4;--dollars:#dcb757;--keepers:#f08585;--tools:#c4c4c4}
+a{text-decoration-color:#7d7464}figure img{opacity:.95}
+}
+
+.m>summary{padding-top:8px;padding-bottom:8px}.m>summary::before{top:22px;transform:none}
+.mt{font-size:1rem}.ms{flex-basis:100%;font-size:.84rem;color:var(--muted);line-height:1.3}
+.m>.b{padding:2px 0 8px 10px}
+.yg{display:grid;grid-template-columns:repeat(auto-fill,minmax(60px,1fr));gap:6px;margin:6px 0 10px;position:relative}
+.yb{font:inherit;font-size:1rem;min-height:44px;padding:4px 2px;border:1px solid var(--rule);background:var(--card);color:var(--ink);border-radius:6px;position:relative;text-align:center;line-height:1.15}
+.yb.w{grid-column:span 2;font-size:.86rem}
+.yb.on{border:2px solid var(--c);background:var(--hit)}
+.kd{position:absolute;top:1px;right:4px;font-size:.72rem;color:var(--keepers)}
+.ed{position:absolute;bottom:2px;right:5px;font-size:.5rem;color:var(--c)}
+.lgd{font-size:.8rem;color:var(--muted);margin:6px 0 2px}.lgd .kd,.lgd .ed{position:static;font-size:.8rem}
+.yp{grid-column:1/-1;border-left:3px solid var(--c);padding:2px 0 6px 6px;background:var(--paper)}
+.yh{font-size:.95rem;margin:.25em 0;color:var(--muted)}
+.bl{margin:4px 0}
+.ev{margin:.2em 0;font-size:.94rem}.sp{margin:.2em 0;font-size:.92rem}
+.mo>summary{font-size:.88rem;color:var(--muted);min-height:44px;padding-top:6px;padding-bottom:6px}
+.mo>.b,.mo{font-size:.92rem}
+
+.sp2{display:flex;gap:8px;margin:6px 0 8px;flex-wrap:wrap}.sp1{flex:1 1 140px;max-width:48%}
+.sp1 figure{margin:0}.sp2 img,figure img{background:#fff}
+.pf{font-size:.8rem;color:var(--muted);margin:.2em 0}
+figure img[data-s]{min-height:40px}
+details::details-content{transition:height .22s ease,opacity .22s ease,content-visibility .22s allow-discrete;height:0;overflow:clip;opacity:0}
+details[open]::details-content{height:auto;opacity:1}
+.yp{animation:ypin .22s ease}
+@keyframes ypin{from{opacity:0;transform:translateY(-6px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){details::details-content{transition:none}.yp{animation:none}}
+</style></head><body><main><div class=top><h1>Coin Hunting Reference</h1><p class=sm>Roll hunting and metal detecting reference.</p><p class=sm>Version 3.4, updated December 12, 2026. This replaces every earlier version.</p></div><div class=sr><div class=bar><input id=q type=search placeholder='Search date, mint mark, error' autocomplete=off aria-label='Search'><button id=ca type=button>Close all</button></div><div id=res></div></div><div id=app><details class='t t-tools' id=start><summary><h2>Start here</h2><i class=ct>how to use, reference, logs</i></summary></details><details class='t t-cents' id=cents><summary><h2>Cents (pennies)</h2><i class=ct>9 series · 237 years</i></summary></details><details class='t t-nickels' id=nickels><summary><h2>Nickels</h2><i class=ct>5 series · 160 years</i></summary></details><details class='t t-dimes' id=dimes><summary><h2>Dimes</h2><i class=ct>7 series · 219 years</i></summary></details><details class='t t-quarters' id=quarters><summary><h2>Quarters</h2><i class=ct>9 series · 212 years</i></summary></details><details class='t t-halves' id=halves><summary><h2>Half dollars</h2><i class=ct>7 series · 174 years</i></summary></details><details class='t t-dollars' id=dollars><summary><h2>Dollars</h2><i class=ct>7 series · 100 years</i></summary></details></div><noscript><p>This file needs JavaScript to open its sections.</p></noscript></main><button id=totop type=button aria-label='Back to top'>Top ↑</button><script>
+(function(){
+var D,$=function(i){return document.getElementById(i)},z=$('z');
+var LB=[3,4,5,6,7,8,9,10,11,13,15,17,19,23,27,31,35,43,51,59,67,83,99,115,131,163,195,227,258],LE=[0,0,0,0,0,0,0,0,1,1,1,1,2,2,2,2,3,3,3,3,4,4,4,4,5,5,5,5,0],
+DB=[1,2,3,4,5,7,9,13,17,25,33,49,65,97,129,193,257,385,513,769,1025,1537,2049,3073,4097,6145,8193,12289,16385,24577],DE=[0,0,0,0,1,1,2,2,3,3,4,4,5,5,6,6,7,7,8,8,9,9,10,10,11,11,12,12,13,13];
+function b64(s){var r=atob(s),n=r.length,u=new Uint8Array(n);for(var i=0;i<n;i++)u[i]=r.charCodeAt(i);return u}
+function infl(s){var p=0,bb=0,bc=0,o=new Uint8Array(s.length*8),n=0,i;
+function g(k){var v=bb;while(bc<k){v|=s[p++]<<bc;bc+=8}bb=v>>k;bc-=k;return v&((1<<k)-1)}
+function put(b){if(n>=o.length){var t=new Uint8Array(o.length*2);t.set(o);o=t}o[n++]=b}
+function mk(l,m){var c=new Uint16Array(16),f=new Uint16Array(m),off=new Uint16Array(16),i;for(i=0;i<m;i++)c[l[i]]++;c[0]=0;for(i=1;i<16;i++)off[i]=off[i-1]+c[i-1];for(i=0;i<m;i++)if(l[i])f[off[l[i]]++]=i;return[c,f]}
+function d(h){var c=0,f=0,x=0,l,k;for(l=1;l<16;l++){c|=g(1);k=h[0][l];if(c-k<f)return h[1][x+(c-f)];x+=k;f+=k;f<<=1;c<<=1}throw 1}
+function cd(lh,dh){for(;;){var y=d(lh);if(y<256)put(y);else if(y==256)return;else{y-=257;var len=LB[y]+g(LE[y]),s2=d(dh),dist=DB[s2]+g(DE[s2]);for(i=0;i<len;i++)put(o[n-dist])}}}
+var last;do{last=g(1);var t=g(2);
+if(t==0){bb=0;bc=0;var ln=s[p]|s[p+1]<<8;p+=4;for(i=0;i<ln;i++)put(s[p++])}
+else if(t==1){var l=new Uint8Array(288);for(i=0;i<288;i++)l[i]=i<144?8:i<256?9:i<280?7:8;var dl=new Uint8Array(30).fill(5);cd(mk(l,288),mk(dl,30))}
+else if(t==2){var nl=g(5)+257,nd=g(5)+1,nc=g(4)+4,od=[16,17,18,0,8,7,9,6,10,5,11,4,12,3,13,2,14,1,15],ls=new Uint8Array(19);for(i=0;i<nc;i++)ls[od[i]]=g(3);var ch=mk(ls,19),ll=new Uint8Array(nl+nd),ix=0;
+while(ix<nl+nd){var sy=d(ch);if(sy<16)ll[ix++]=sy;else{var v=0,r;if(sy==16){v=ll[ix-1];r=3+g(2)}else if(sy==17)r=3+g(3);else r=11+g(7);while(r--)ll[ix++]=v}}
+cd(mk(ll.subarray(0,nl),nl),mk(ll.subarray(nl),nd))}else throw 1}while(!last);return o.subarray(0,n)}
+var ready=fetch('data.bin').then(function(r){return r.arrayBuffer()}).then(function(ab){var u=new Uint8Array(ab);return new Promise(function(res){
+function fb(){try{res(JSON.parse(new TextDecoder().decode(infl(u))))}catch(e){res(null)}}
+if(window.DecompressionStream){try{new Response(new Blob([u]).stream().pipeThrough(new DecompressionStream('gzip'))).text().then(function(t){res(JSON.parse(t))},fb)}catch(e){fb()}}else fb()})}).then(function(d){D=d;if(d)preload();if(!d){$('res').style.display='block';$('res').innerHTML='<a><span class=z>This browser could not unpack the file. Try a current version of Chrome or Safari.</span></a>'}return d});
+function notes(d){var ms=d.querySelectorAll('.k');for(var i=0;i<ms.length;i++){var m=ms[i];if(m.querySelector('textarea'))continue;var k='coinnote:'+m.dataset.k,t=document.createElement('textarea');try{t.value=localStorage.getItem(k)||''}catch(x){}t.placeholder='Type your notes here. They are saved on this phone.';t.addEventListener('input',(function(t,k){return function(){try{localStorage.setItem(k,t.value)}catch(x){}}})(t,k));m.appendChild(t)}}
+function imgs(d){var im=d.querySelectorAll('img[data-s]');for(var i=0;i<im.length;i++){var m=im[i];m.addEventListener('error',function(){var f=this.parentElement.querySelector('.pf');if(f)f.hidden=false;this.style.display='none'});m.addEventListener('load',function(){var f=this.parentElement.querySelector('.pf');if(f)f.hidden=true});m.src=m.dataset.s}}
+function preload(){var L=D.pl||[],i=0;function nx(){if(i>=L.length)return;var im=new Image();im.onload=im.onerror=function(){i++;setTimeout(nx,40)};im.src=L[i]}
+if(navigator.serviceWorker){navigator.serviceWorker.register('sw.js').catch(function(){})}
+if(window.requestIdleCallback)requestIdleCallback(function(){setTimeout(nx,800)});else setTimeout(nx,1500)}
+function fill(el){if(!D||el.dataset.f)return;var h=D.b[el.id];if(h==null)return;el.dataset.f=1;var d=document.createElement('div');d.className='b';d.innerHTML=h;imgs(d);el.appendChild(d);notes(d)}
+function selY(b,keep){var g=b.parentElement,old=g.querySelector(':scope>.yp');
+if(old&&old.dataset.y===b.id){if(keep)return;old.remove();b.classList.remove('on');b.setAttribute('aria-expanded','false');return}
+if(old){old.remove();var o=g.querySelector(':scope>.yb.on');if(o){o.classList.remove('on');o.setAttribute('aria-expanded','false')}}
+var h=D.b[b.id];if(h==null)return;var p=document.createElement('div');p.className='yp';p.dataset.y=b.id;p.id=b.id+'-p';p.innerHTML=h;imgs(p);notes(p);b.classList.add('on');b.setAttribute('aria-expanded','true');
+var bs=g.querySelectorAll(':scope>.yb'),nx=null,i=[].indexOf.call(bs,b);for(i=i+1;i<bs.length;i++){if(bs[i].offsetTop>b.offsetTop){nx=bs[i];break}}
+g.insertBefore(p,nx)}
+function opn(el){el.open=true;fill(el)}
+document.addEventListener('toggle',function(e){var d=e.target;if(d.tagName==='DETAILS'&&d.open)ready.then(function(){fill(d)})},true);
+function hideRes(){$('res').style.display='none'}
+function go(id){return ready.then(function(){if(!D)return false;var ch=[],k=id;while(k){ch.unshift(k);k=D.p[k]}var el=null;
+for(var i=0;i<ch.length;i++){el=$(ch[i]);if(!el)return false;if(el.tagName==='DETAILS')opn(el);else if(el.classList.contains('yb'))selY(el,true)}
+if(!el)return false;var t=el;if(el.classList.contains('yb'))t=el.parentElement.querySelector(':scope>.yp')||el;function scrl(){var y=t.getBoundingClientRect().top+window.scrollY-72;window.scrollTo(0,Math.max(0,y))}scrl();requestAnimationFrame(function(){requestAnimationFrame(scrl)});setTimeout(scrl,280);t.classList.add('hit');setTimeout(function(){t.classList.remove('hit')},2200);return true})}
+window.coinGo=go;
+document.addEventListener('click',function(e){var a=e.target.closest('a[href]');if(!a)return;var h=a.getAttribute('href');
+if(h.charAt(0)==='#'){e.preventDefault();var id=decodeURIComponent(h.slice(1));hideRes();go(id).then(function(ok){if(ok)history.replaceState(null,'',h)})}});
+window.addEventListener('load',function(){if(location.hash)go(decodeURIComponent(location.hash.slice(1)))});window.addEventListener('hashchange',function(){if(location.hash)go(decodeURIComponent(location.hash.slice(1)))});
+// one search for the whole file
+var IX=null;
+function dec(s){return s.replace(/&lt;/g,'<').replace(/&gt;/g,'>').replace(/&quot;/g,'"').replace(/&#x27;/g,"'").replace(/&amp;/g,'&')}
+function bix(){IX=D.i.map(function(e){var t=dec(D.b[e[0]].replace(/<details[^>]*\sid=[^>]*>[\s\S]*?<\/details>/g,' ').replace(/<button[\s\S]*?<\/button>/g,' ').replace(/<[^>]*>/g,' ')).replace(/[\u2013\u2014]/g,'-').replace(/\s+/g,' ');return{id:e[0],k:e[3],p:D.P[e[1]],t:e[2],x:t,l:(D.P[e[1]]+' '+e[2]+' '+t).toLowerCase()}})}
+function esc(s){return s.replace(/&/g,'&amp;').replace(/</g,'&lt;')}
+var inp=$('q'),res=$('res');
+function run(){ready.then(function(){if(!D)return;if(!IX)bix();var q=inp.value.toLowerCase().replace(/[\u2013\u2014]/g,'-').trim();if(q.length<2){hideRes();return}
+var ts=q.split(/\s+/),hits=[];
+for(var i=0;i<IX.length;i++){var it=IX[i],ok=true;for(var j=0;j<ts.length;j++)if(it.l.indexOf(ts[j])<0){ok=false;break}
+if(ok){var sc=0,y0=it.t.split(' ')[0].toLowerCase();if(ts.length>1&&it.l.indexOf(q)>=0)sc-=20;if(ts.indexOf(y0)>=0)sc-=10;for(var j2=0;j2<ts.length;j2++)if(/^\d{4}/.test(ts[j2])&&ts[j2].slice(0,4)===y0.slice(0,4))sc-=5;if(!it.k)sc+=6;if(it.t.toLowerCase().indexOf(q)===0)sc-=12;hits.push([sc,i])}}
+hits.sort(function(a,b){return a[0]-b[0]||a[1]-b[1]});
+var n=Math.min(hits.length,80),h='<a><span class=z>'+hits.length+' match'+(hits.length!=1?'es':'')+(hits.length>n?' (first '+n+' shown)':'')+'</span></a>';
+if(!hits.length)h='<a><span class=z>No match. Try a year, a mint mark or an error word.</span></a>';
+for(var k=0;k<n;k++){var it2=IX[hits[k][1]],lo=it2.x.toLowerCase().indexOf(ts[ts.length-1]),sn=lo<0?'':'…'+it2.x.substr(Math.max(0,lo-50),130)+'…';
+h+='<a href="#'+it2.id+'"><span class=p>'+esc(it2.p)+'</span><br>'+esc(it2.t)+(sn?'<br><span class=z>'+esc(sn)+'</span>':'')+'</a>'}
+res.innerHTML=h;res.style.display='block'})}
+inp.addEventListener('input',run);inp.addEventListener('keydown',function(e){if(e.key==='Enter'){var a=res.querySelector('a[href]');if(a)a.click()}});
+var tt=$('totop');window.addEventListener('scroll',function(){tt.style.display=window.scrollY>600?'block':'none'},{passive:true});tt.addEventListener('click',function(){window.scrollTo(0,0)});
+function ex(el){opn(el);var c=el.querySelectorAll(':scope>.b>details');for(var i=0;i<c.length;i++)ex(c[i])}
+document.addEventListener('click',function(e){var yb=e.target.closest('button.yb');if(yb){ready.then(function(){if(D)selY(yb)});return}var b=e.target.closest('button[data-a]');if(!b)return;var t=$(b.dataset.t);if(!t)return;
+ready.then(function(){if(b.dataset.a==='1'){ex(t)}else{var ds=t.querySelectorAll('details');for(var i=0;i<ds.length;i++)ds[i].open=false;t.open=true;t.scrollIntoView({block:'start'})}})});
+$('ca').addEventListener('click',function(){var ds=document.querySelectorAll('details[open]');for(var i=0;i<ds.length;i++)ds[i].open=false;var ps=document.querySelectorAll('.yp');for(i=0;i<ps.length;i++)ps[i].remove();var on=document.querySelectorAll('.yb.on');for(i=0;i<on.length;i++){on[i].classList.remove('on');on[i].setAttribute('aria-expanded','false')}window.scrollTo(0,0);hideRes()});
+})();
+</script></body></html>
