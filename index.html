@@ -1,4 +1,4 @@
-<!doctype html><html lang=en><head><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><meta name=theme-color content='#fbf8f1'><link rel=manifest href=manifest.webmanifest><link rel=icon href=icon-192.png><link rel=apple-touch-icon href=icon-192.png><meta name=apple-mobile-web-app-capable content=yes><meta name=apple-mobile-web-app-title content='Coin Reference'><title>Coin Hunting Reference, version 3.9</title><style>
+<!doctype html><html lang=en><head><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><meta name=theme-color content='#fbf8f1'><link rel=manifest href=manifest.webmanifest><link rel=icon href=icon-192.png><link rel=apple-touch-icon href=icon-192.png><meta name=apple-mobile-web-app-capable content=yes><meta name=apple-mobile-web-app-title content='Coin Reference'><title>Coin Hunting Reference, version 4.0</title><style>
 :root{color-scheme:light dark;--card:#fff;--hit:#fff3c4;--ink2:#3b372f;--edge:#b9ae98;--ink:#1d1b17;--muted:#6b655a;--rule:#d9d2c3;--paper:#fbf8f1;--cents:#8a4b22;--nickels:#55606a;--dimes:#2c5a87;--quarters:#2d6a45;--halves:#5d3f7c;--dollars:#86661a;--keepers:#9b2c2c;--tools:#4a4a4a}
 *{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
 body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.45 Georgia,"Noto Serif","PT Serif",serif;font-weight:400;font-variant-numeric:tabular-nums}
@@ -135,9 +135,10 @@ details[open]::details-content{height:auto;opacity:1}
 .krl{margin:4px 0 6px;padding:4px 8px 4px 24px;background:rgba(155,44,44,.06);border-left:3px solid var(--keepers);font-size:.92rem}
 .krl li{margin:.15em 0}
 .kbk .klr{padding:6px 4px;min-height:36px}
+.k2009{margin:6px 0 2px}.k2009>summary{font-size:.95rem;min-height:40px}.stash[hidden]{display:none!important}
 .kmore{margin:4px 0 8px}
 .kmore>summary{font-size:.86rem;color:var(--muted);min-height:40px}
-</style></head><body><main><div class=top><h1>Coin Hunting Reference</h1><p class=sm>Roll hunting and metal detecting reference.</p><p class=sm>Version 3.9, updated December 20, 2026. This replaces every earlier version.</p></div><div class=sr><div class=bar><input id=q type=search placeholder='Search date, mint mark, error' autocomplete=off aria-label='Search'><button id=ca type=button>Close all</button></div><div id=res></div></div><div id=app><details class='t t-tools' id=start><summary><h2>Start here</h2><i class=ct>how to use, reference, logs</i></summary></details><details class='t t-cents' id=cents><summary><h2>Cents (pennies)</h2><i class=ct>9 series · 237 years</i></summary></details><details class='t t-nickels' id=nickels><summary><h2>Nickels</h2><i class=ct>5 series · 160 years</i></summary></details><details class='t t-dimes' id=dimes><summary><h2>Dimes</h2><i class=ct>7 series · 219 years</i></summary></details><details class='t t-quarters' id=quarters><summary><h2>Quarters</h2><i class=ct>9 series · 212 years</i></summary></details><details class='t t-halves' id=halves><summary><h2>Half dollars</h2><i class=ct>7 series · 174 years</i></summary></details><details class='t t-dollars' id=dollars><summary><h2>Dollars</h2><i class=ct>7 series · 100 years</i></summary></details></div><noscript><p>This file needs JavaScript to open its sections.</p></noscript></main><button id=totop type=button aria-label='Back to top'>Top ↑</button><script>
+</style></head><body><main><div class=top><h1>Coin Hunting Reference</h1><p class=sm>Roll hunting and metal detecting reference.</p><p class=sm>Version 4.0, updated December 20, 2026. This replaces every earlier version.</p></div><div class=sr><div class=bar><input id=q type=search placeholder='Search date, mint mark, error' autocomplete=off aria-label='Search'><button id=ca type=button>Close all</button></div><div id=res></div></div><div id=app><details class='t t-tools' id=start><summary><h2>Start here</h2><i class=ct>how to use, reference, logs</i></summary></details><details class='t t-cents' id=cents><summary><h2>Cents (pennies)</h2><i class=ct>9 series · 237 years</i></summary></details><details class='t t-nickels' id=nickels><summary><h2>Nickels</h2><i class=ct>5 series · 160 years</i></summary></details><details class='t t-dimes' id=dimes><summary><h2>Dimes</h2><i class=ct>7 series · 219 years</i></summary></details><details class='t t-quarters' id=quarters><summary><h2>Quarters</h2><i class=ct>9 series · 212 years</i></summary></details><details class='t t-halves' id=halves><summary><h2>Half dollars</h2><i class=ct>7 series · 174 years</i></summary></details><details class='t t-dollars' id=dollars><summary><h2>Dollars</h2><i class=ct>7 series · 100 years</i></summary></details></div><noscript><p>This file needs JavaScript to open its sections.</p></noscript></main><button id=totop type=button aria-label='Back to top'>Top ↑</button><script>
 (function(){
 var D,$=function(i){return document.getElementById(i)},z=$('z');
 var LB=[3,4,5,6,7,8,9,10,11,13,15,17,19,23,27,31,35,43,51,59,67,83,99,115,131,163,195,227,258],LE=[0,0,0,0,0,0,0,0,1,1,1,1,2,2,2,2,3,3,3,3,4,4,4,4,5,5,5,5,0],
@@ -161,7 +162,10 @@ if(window.DecompressionStream){try{new Response(new Blob([u]).stream().pipeThrou
 function notes(d){var ms=d.querySelectorAll('.k');for(var i=0;i<ms.length;i++){var m=ms[i];if(m.querySelector('textarea'))continue;var k='coinnote:'+m.dataset.k,t=document.createElement('textarea');try{t.value=localStorage.getItem(k)||''}catch(x){}t.placeholder='Type your notes here. They are saved on this phone.';t.addEventListener('input',(function(t,k){return function(){try{localStorage.setItem(k,t.value)}catch(x){}}})(t,k));m.appendChild(t)}}
 function imgs(d){var im=d.querySelectorAll('img[data-s]');for(var i=0;i<im.length;i++){var m=im[i];m.addEventListener('error',function(){var f=this.parentElement.querySelector('.pf');if(f)f.hidden=false;this.style.display='none'});m.addEventListener('load',function(){var f=this.parentElement.querySelector('.pf');if(f)f.hidden=true});m.src=m.dataset.s}}
 function preload(){var L=D.pl||[],i=0;function nx(){if(i>=L.length)return;var im=new Image();im.onload=im.onerror=function(){i++;setTimeout(nx,40)};im.src=L[i]}
-if(navigator.serviceWorker){navigator.serviceWorker.register('sw.js').catch(function(){})}
+if(navigator.serviceWorker){(function(){var sw=navigator.serviceWorker,had=!!sw.controller,done=false;
+try{if(sessionStorage.getItem('sw-reloaded')==='1'){done=true;sessionStorage.removeItem('sw-reloaded')}}catch(x){}
+sw.addEventListener('controllerchange',function(){if(!had){had=true;return}if(done)return;done=true;try{sessionStorage.setItem('sw-reloaded','1')}catch(x){}location.reload()});
+sw.register('sw.js',{updateViaCache:'none'}).then(function(reg){reg.update().catch(function(){});document.addEventListener('visibilitychange',function(){if(!document.hidden)reg.update().catch(function(){})})}).catch(function(){})})()}
 if(window.requestIdleCallback)requestIdleCallback(function(){setTimeout(nx,800)});else setTimeout(nx,1500)}
 
 // ---- Keeper lists and error names shown on mint marks (added Dec 20, 2026) ----
@@ -326,10 +330,12 @@ var top=el.id;if(['cents','nickels','dimes','quarters','halves','dollars'].index
 var w=document.createElement('div');w.innerHTML=denomBlock(top);var blk=w.firstChild;
 var q=d.querySelector(':scope>details#'+top+'-quick');
 if(q)d.insertBefore(blk,q);else d.appendChild(blk);
-var more=document.createElement('details');more.className='kmore';more.innerHTML='<summary>More notes: quick sort and keeper details</summary>';
-var mb=document.createElement('div');mb.className='b';more.appendChild(mb);
-[top+'-quick',top+'-front',top+'-keepers',top+'-back'].forEach(function(id){var n=d.querySelector(':scope>details#'+id);if(n)mb.appendChild(n)});
-blk.parentNode.insertBefore(more,blk.nextSibling)}
+var stash=document.createElement('div');stash.className='stash';stash.hidden=true;
+[top+'-quick',top+'-front',top+'-keepers',top+'-back','keepers'].forEach(function(id){var n=d.querySelector(':scope>details#'+id);if(!n)return;
+if(id==='keepers'){var kb=blk.querySelector('.bk-keep>.klb');n.classList.add('k2009');if(kb){kb.appendChild(n);return}}
+stash.appendChild(n)});
+if(stash.children.length)d.appendChild(stash)}
+function showStash(el){for(var a=el;a;a=a.parentElement){if(a.classList&&a.classList.contains('stash')){a.hidden=false;return}}}
 function openDomAncestors(el){for(var a=el.parentElement;a;a=a.parentElement){if(a.tagName==='DETAILS'&&!a.open)opn(a)}}
 function markMints(root){
 if(!D)return;var ms=root.querySelectorAll('details.m');
@@ -349,7 +355,7 @@ document.addEventListener('toggle',function(e){var d=e.target;if(d.tagName==='DE
 function hideRes(){$('res').style.display='none'}
 function go(id){return ready.then(function(){if(!D)return false;var ch=[],k=id;while(k){ch.unshift(k);k=D.p[k]}var el=null;
 for(var i=0;i<ch.length;i++){el=$(ch[i]);if(!el)return false;if(el.tagName==='DETAILS')opn(el);else if(el.classList.contains('yb'))selY(el,true)}
-if(!el)return false;var t=el;if(el.classList.contains('yb'))t=el.parentElement.querySelector(':scope>.yp')||el;function scrl(){var y=t.getBoundingClientRect().top+window.scrollY-72;window.scrollTo(0,Math.max(0,y))}scrl();requestAnimationFrame(function(){requestAnimationFrame(scrl)});setTimeout(scrl,280);openDomAncestors(t);t.classList.add('hit');setTimeout(function(){t.classList.remove('hit')},2200);return true})}
+if(!el)return false;var t=el;if(el.classList.contains('yb'))t=el.parentElement.querySelector(':scope>.yp')||el;function scrl(){var y=t.getBoundingClientRect().top+window.scrollY-72;window.scrollTo(0,Math.max(0,y))}scrl();requestAnimationFrame(function(){requestAnimationFrame(scrl)});setTimeout(scrl,280);openDomAncestors(t);showStash(t);t.classList.add('hit');setTimeout(function(){t.classList.remove('hit')},2200);return true})}
 window.coinGo=go;
 document.addEventListener('click',function(e){var a=e.target.closest('a[href]');if(!a)return;var h=a.getAttribute('href');
 if(h.charAt(0)==='#'){e.preventDefault();var id=decodeURIComponent(h.slice(1));hideRes();go(id).then(function(ok){if(ok)history.replaceState(null,'',h)})}});
