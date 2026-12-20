@@ -1,4 +1,4 @@
-<!doctype html><html lang=en><head><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><meta name=theme-color content='#fbf8f1'><link rel=manifest href=manifest.webmanifest><link rel=icon href=icon-192.png><link rel=apple-touch-icon href=icon-192.png><meta name=apple-mobile-web-app-capable content=yes><meta name=apple-mobile-web-app-title content='Coin Reference'><title>Coin Hunting Reference, version 3.8</title><style>
+<!doctype html><html lang=en><head><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><meta name=theme-color content='#fbf8f1'><link rel=manifest href=manifest.webmanifest><link rel=icon href=icon-192.png><link rel=apple-touch-icon href=icon-192.png><meta name=apple-mobile-web-app-capable content=yes><meta name=apple-mobile-web-app-title content='Coin Reference'><title>Coin Hunting Reference, version 3.9</title><style>
 :root{color-scheme:light dark;--card:#fff;--hit:#fff3c4;--ink2:#3b372f;--edge:#b9ae98;--ink:#1d1b17;--muted:#6b655a;--rule:#d9d2c3;--paper:#fbf8f1;--cents:#8a4b22;--nickels:#55606a;--dimes:#2c5a87;--quarters:#2d6a45;--halves:#5d3f7c;--dollars:#86661a;--keepers:#9b2c2c;--tools:#4a4a4a}
 *{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
 body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.45 Georgia,"Noto Serif","PT Serif",serif;font-weight:400;font-variant-numeric:tabular-nums}
@@ -121,7 +121,23 @@ details[open]::details-content{height:auto;opacity:1}
 .yb .me{font-size:.78rem;margin-top:3px}
 .yb.mx,.yb.mk2{grid-column:span 2;text-align:left;padding:4px 6px}
 @media (prefers-color-scheme:dark){.mb{background:#d9483b}.m.mx>summary{background:rgba(217,72,59,.13)}}
-</style></head><body><main><div class=top><h1>Coin Hunting Reference</h1><p class=sm>Roll hunting and metal detecting reference.</p><p class=sm>Version 3.8, updated December 20, 2026. This replaces every earlier version.</p></div><div class=sr><div class=bar><input id=q type=search placeholder='Search date, mint mark, error' autocomplete=off aria-label='Search'><button id=ca type=button>Close all</button></div><div id=res></div></div><div id=app><details class='t t-tools' id=start><summary><h2>Start here</h2><i class=ct>how to use, reference, logs</i></summary></details><details class='t t-cents' id=cents><summary><h2>Cents (pennies)</h2><i class=ct>9 series · 237 years</i></summary></details><details class='t t-nickels' id=nickels><summary><h2>Nickels</h2><i class=ct>5 series · 160 years</i></summary></details><details class='t t-dimes' id=dimes><summary><h2>Dimes</h2><i class=ct>7 series · 219 years</i></summary></details><details class='t t-quarters' id=quarters><summary><h2>Quarters</h2><i class=ct>9 series · 212 years</i></summary></details><details class='t t-halves' id=halves><summary><h2>Half dollars</h2><i class=ct>7 series · 174 years</i></summary></details><details class='t t-dollars' id=dollars><summary><h2>Dollars</h2><i class=ct>7 series · 100 years</i></summary></details></div><noscript><p>This file needs JavaScript to open its sections.</p></noscript></main><button id=totop type=button aria-label='Back to top'>Top ↑</button><script>
+
+.k3{padding:0 0 4px}
+.k3h{padding:8px 8px 6px 10px;font-size:1rem;border-bottom:1px solid var(--rule)}
+.k3h b{color:var(--keepers)}
+.kbk{margin:0;border-bottom:1px solid var(--rule)}
+.kbk:last-child{border-bottom:0}
+.kbk>summary{font-size:.98rem;min-height:42px;padding-top:6px;padding-bottom:6px}
+.kbk>summary .ct{margin-left:auto;padding-left:8px}
+.bk-keep>summary b{color:var(--keepers)}
+.bk-com>summary b{color:var(--c,var(--ink))}
+.bk-long>summary b{color:var(--muted)}
+.krl{margin:4px 0 6px;padding:4px 8px 4px 24px;background:rgba(155,44,44,.06);border-left:3px solid var(--keepers);font-size:.92rem}
+.krl li{margin:.15em 0}
+.kbk .klr{padding:6px 4px;min-height:36px}
+.kmore{margin:4px 0 8px}
+.kmore>summary{font-size:.86rem;color:var(--muted);min-height:40px}
+</style></head><body><main><div class=top><h1>Coin Hunting Reference</h1><p class=sm>Roll hunting and metal detecting reference.</p><p class=sm>Version 3.9, updated December 20, 2026. This replaces every earlier version.</p></div><div class=sr><div class=bar><input id=q type=search placeholder='Search date, mint mark, error' autocomplete=off aria-label='Search'><button id=ca type=button>Close all</button></div><div id=res></div></div><div id=app><details class='t t-tools' id=start><summary><h2>Start here</h2><i class=ct>how to use, reference, logs</i></summary></details><details class='t t-cents' id=cents><summary><h2>Cents (pennies)</h2><i class=ct>9 series · 237 years</i></summary></details><details class='t t-nickels' id=nickels><summary><h2>Nickels</h2><i class=ct>5 series · 160 years</i></summary></details><details class='t t-dimes' id=dimes><summary><h2>Dimes</h2><i class=ct>7 series · 219 years</i></summary></details><details class='t t-quarters' id=quarters><summary><h2>Quarters</h2><i class=ct>9 series · 212 years</i></summary></details><details class='t t-halves' id=halves><summary><h2>Half dollars</h2><i class=ct>7 series · 174 years</i></summary></details><details class='t t-dollars' id=dollars><summary><h2>Dollars</h2><i class=ct>7 series · 100 years</i></summary></details></div><noscript><p>This file needs JavaScript to open its sections.</p></noscript></main><button id=totop type=button aria-label='Back to top'>Top ↑</button><script>
 (function(){
 var D,$=function(i){return document.getElementById(i)},z=$('z');
 var LB=[3,4,5,6,7,8,9,10,11,13,15,17,19,23,27,31,35,43,51,59,67,83,99,115,131,163,195,227,258],LE=[0,0,0,0,0,0,0,0,1,1,1,1,2,2,2,2,3,3,3,3,4,4,4,4,5,5,5,5,0],
@@ -199,15 +215,129 @@ var h='';if(ci.kd&&!b.querySelector('.kd'))h+='<span class="mb mk">★ Key date<
 if(h){b.classList.add('mk2');b.insertAdjacentHTML('beforeend',h)}
 if(ci.errs.length){b.classList.add('mx');b.insertAdjacentHTML('beforeend','<span class=me><b>Error:</b> '+esc2(ci.errs.join(' · '))+'</span>')}}
 function addKeeperList(el,d){if(!D||!D.b[el.id]||D.b[el.id].indexOf('<div class=yg>')<0)return;
-if(!d.querySelector('.kls')){var w=document.createElement('div');w.innerHTML=keeperList(el.id);d.insertBefore(w.firstChild,d.firstChild)}
+if(!d.querySelector('.kls')){var sb=seriesBlock(el.id);if(sb){var w=document.createElement('div');w.innerHTML=sb;d.insertBefore(w.firstChild,d.firstChild)}}
 var bs=d.querySelectorAll('button.yb');for(var i=0;i<bs.length;i++)markYearBtn(bs[i])}
+
+// ---- Keepers / Common errors / Longshots block (Dec 20, 2026 follow-up) ----
+var ROLL_FIRST=1934;
+var LONG_RX=/bronze|steel cent|planchet|mule|restr|no d\b|three[- ]legged|wrong/i;
+function yrOf(id){var m=(id||'').match(/(\d{4})/);return m?+m[1]:0}
+function linksIn(id){return (D.b[id]||'').match(/href="#([^"]+)"/g)||[]}
+function linkIds(id){return linksIn(id).map(function(x){return x.slice(7,-1)})}
+var FRONT_IDS=null,BACK_IDS=null;
+function listSets(){if(FRONT_IDS)return;FRONT_IDS={};BACK_IDS={};
+['cents','nickels','dimes','quarters','halves','dollars'].forEach(function(t){linkIds(t+'-front').forEach(function(x){FRONT_IDS[x]=1});linkIds(t+'-back').forEach(function(x){BACK_IDS[x]=1})})}
+function errTags(id){var h=D.b[id]||'',find=false,big=false,re=/<div class=x><div class=l>([\s\S]*?)<\/div>/g,m;
+while((m=re.exec(h))){if(m[1].indexOf('Error or variety')<0)continue;if(/kb-find/.test(m[1]))find=true;if(/kb-big/.test(m[1]))big=true}
+return{find:find,big:big}}
+function isLong(cid,year,errs){listSets();var t=errTags(cid);
+if(t.big)return true;if(t.find)return false;
+if(BACK_IDS[cid]||BACK_IDS[year])return true;
+if(FRONT_IDS[cid])return false;
+if(errs.some(function(e){return LONG_RX.test(e)}))return true;
+return yrOf(year)<ROLL_FIRST}
+function bucketRow(href,label,tags,extra){return '<a class=klr href="#'+href+'"><span class=klm>'+esc2(label)+'</span>'+(tags||'')+(extra?'<span class=kle>'+esc2(extra)+'</span>':'')+'</a>'}
+function bucket(title,cls,rows,open){if(!rows.length)return '';return '<details class="kbk '+cls+'"'+(open?' open':'')+'><summary><b>'+title+'</b><i class=ct>'+rows.length+'</i></summary><div class=klb>'+rows.join('')+'</div></details>'}
+function ruleLines(list){return list&&list.length?'<ul class=krl>'+list.map(function(x){return '<li>'+x+'</li>'}).join('')+'</ul>':''}
+var SERIES_RULES={
+'cents-elc':['Every early large cent (1793 to 1814) is a keeper.'],
+'cents-cor':['Every Coronet large cent is a keeper.'],
+'cents-brc':['Every Braided Hair large cent is a keeper.'],
+'cents-fe':['Every Flying Eagle cent is a keeper.'],
+'cents-ind':['Every Indian Head cent is a keeper.'],
+'cents-wht':['Every wheat cent (1909 to 1958) is a keeper. 1943 is steel: a magnet sticks.'],
+'cents-mem':['1959 to 1981 are copper (3.11 g): keep. 1982: 3.11 g is copper (keep), 2.50 g is zinc.'],
+'keepers':['Keep every 2009 cent: all four designs, Philadelphia and Denver.'],
+'cents-shc':['2017-P (P under the date) and 2025 (last year of the cent): keep.'],
+'nickels-shn':['Every Shield nickel is a keeper.'],
+'nickels-lib':['Every Liberty Head (V) nickel is a keeper.'],
+'nickels-buf':['Every Buffalo nickel with a readable date is a keeper.'],
+'nickels-jef':['War nickels, 1942 to 1945: a large mint mark above Monticello means 35% silver.'],
+'dimes-dbd':['Every Draped Bust dime is a keeper (silver).'],
+'dimes-cbd':['Every Capped Bust dime is a keeper (silver).'],
+'dimes-sld':['Every Seated Liberty dime is a keeper (silver).'],
+'dimes-bad':['Every Barber dime is a keeper (silver).'],
+'dimes-mer':['Every Mercury dime is a keeper (silver).'],
+'dimes-roo':['1946 to 1964: 90% silver. Keep every one.'],
+'quarters-dbq':['Every Draped Bust quarter is a keeper (silver).'],
+'quarters-cbq':['Every Capped Bust quarter is a keeper (silver).'],
+'quarters-slq':['Every Seated Liberty quarter is a keeper (silver).'],
+'quarters-baq':['Every Barber quarter is a keeper (silver).'],
+'quarters-stq':['Every Standing Liberty quarter is a keeper (silver).'],
+'quarters-waq':['1932 to 1964: 90% silver. Keep every one. 1776-1976-S is 40% silver.'],
+'quarters-atb':['2019-W and 2020-W (W on the front): keep.'],
+'halves-ehh':['Every Flowing Hair or Draped Bust half dollar is a keeper (silver).'],
+'halves-cbh':['Every Capped Bust half dollar is a keeper (silver).'],
+'halves-slh':['Every Seated Liberty half dollar is a keeper (silver).'],
+'halves-brh':['Every Barber half dollar is a keeper (silver).'],
+'halves-wlh':['Every Walking Liberty half dollar is a keeper (90% silver).'],
+'halves-frh':['Every Franklin half dollar is a keeper (90% silver).'],
+'halves-ken':['1964: 90% silver. 1965 to 1970: 40% silver. Keep all of them.'],
+'dollars-ehd':['Every Flowing Hair or Draped Bust dollar is a keeper (silver).'],
+'dollars-gsd':['Every Gobrecht or Seated Liberty dollar is a keeper (silver).'],
+'dollars-trd':['Every Trade dollar is a keeper (silver).'],
+'dollars-mor':['Every Morgan dollar is a keeper (90% silver).'],
+'dollars-pea':['Every Peace dollar is a keeper (90% silver).'],
+'dollars-ike':['Eisenhower dollars weighing 24.59 g are 40% silver: keep.']
+};
+var ALLKEEP={'cents-elc':1,'cents-cor':1,'cents-brc':1,'cents-fe':1,'cents-ind':1,'cents-wht':1,'keepers':1,'nickels-shn':1,'nickels-lib':1,'nickels-buf':1,'dimes-dbd':1,'dimes-cbd':1,'dimes-sld':1,'dimes-bad':1,'dimes-mer':1,'quarters-dbq':1,'quarters-cbq':1,'quarters-slq':1,'quarters-baq':1,'quarters-stq':1,'halves-ehh':1,'halves-cbh':1,'halves-slh':1,'halves-brh':1,'halves-wlh':1,'halves-frh':1,'dollars-ehd':1,'dollars-gsd':1,'dollars-trd':1,'dollars-mor':1,'dollars-pea':1};
+function seriesBlock(sid){
+var ys=seriesYears(sid),K=[],C=[],L=[];
+for(var i=0;i<ys.length;i++){var y=ys[i],cs=yearCards(y);
+for(var j=0;j<cs.length;j++){var c=cs[j],lab=mintLabel(c,y),ci=cardInfo(c,lab);
+if(ci.kd||(ci.kp&&!ALLKEEP[sid]))K.push(bucketRow(c,lab,(ci.kd?'<span class="g mk">Key date</span>':'')+(ci.kp?'<span class=g>Keeper</span>':''),''));
+if(ci.errs.length){var r=bucketRow(c,lab,'',ci.errs.join(' · '));if(isLong(c,y,ci.errs))L.push(r);else C.push(r)}}}
+var rules=SERIES_RULES[sid]||[];
+var kb='';
+if(K.length||rules.length){kb='<details class="kbk bk-keep" open><summary><b>Keepers</b>'+(K.length?'<i class=ct>'+K.length+'</i>':'')+'</summary><div class=klb>'+ruleLines(rules)+K.join('')+'</div></details>'}
+var inner=kb+bucket('Common errors','bk-com',C,true)+bucket('Longshots','bk-long',L,false);
+if(!inner)return '';
+return '<div class="kls k3"><div class=k3h><b>Keepers, errors and longshots</b></div>'+inner+'</div>'}
+function listItems(id){var h=D.b[id]||'',out=[],re=/<li>([\s\S]*?)<\/li>/g,m;
+while((m=re.exec(h))){var a=m[1].match(/href="#([^"]+)"[^>]*>([\s\S]*?)<\/a>/);if(!a)continue;var wy=m[1].match(/<span class=wy>([\s\S]*?)<\/span>/);
+out.push({href:a[1],label:txtOf(a[2]),why:wy?txtOf(wy[1]):''})}
+return out}
+var DEN_ERR_RX=/doubled|die |ddr|ddo|\bdd|leaf|tree|rust|spitting|chip|rim|plain edge|eagle|type 2|no mint mark|a and m|small date|planchet|clad layer|over ?\d|mule/i;
+var DEN_RULES={
+cents:['Every cent dated 1958 or earlier (wheat back) is a keeper.','1943 steel cent (a magnet sticks): keep.','1982: 3.11 g is copper (keep), 2.50 g is zinc.','Keep every 2009 cent, and every 2017 cent with a P.'],
+nickels:['War nickels, 1942 to 1945: large mint mark above Monticello, 35% silver.','Keep every Buffalo nickel with a readable date.','1938-D, 1938-S, 1939-D and 1950-D: set aside.'],
+dimes:['Every dime dated 1964 or earlier is 90% silver: keep.','1949-S, 1955, 1955-D and 1955-S are the lowest-mintage silver Roosevelts.'],
+quarters:['Every quarter dated 1964 or earlier is 90% silver: keep.','1776-1976 Bicentennial quarters: keep.','2019-W and 2020-W (W on the front): keep.'],
+halves:['Every half dollar dated 1964 is 90% silver; 1965 to 1970 is 40% silver: keep.','Franklin and Walking Liberty halves: silver, keep any date.','Kennedy 2008-P, 2008-D, 2010-D, 2011-D and 2012-D: low mintage.'],
+dollars:['Morgan and Peace dollars (1935 or earlier): 90% silver, keep.','Eisenhower dollars weighing 24.59 g are 40% silver.','1999-P and 1999-D Susan B. Anthony, 2013-D Taft and Wilson: keep.']
+};
+function byYear(a,b){return (yrOf(a.label)||yrOf(a.href))-(yrOf(b.label)||yrOf(b.href))}
+function denomBlock(top){
+var K=[],C=[],L=[],seen={};
+var kids=Object.keys(D.p).filter(function(k){return D.p[k]===top+'-keepers'});
+kids.forEach(function(k){var s=(D.b[top+'-keepers']||'').match(new RegExp("<details class='d' id="+k+"><summary>([\\s\\S]*?)</summary>"));if(!s)return;
+var t=s[1].replace(/<i class=ct>([\s\S]*?)<\/i>/,' · $1');K.push({href:k,label:txtOf(t),why:''})});
+if(top==='quarters'&&D.b['quarters-keepers-low'])K.push({href:'quarters-keepers-low',label:'Low-mintage circulating quarters, lowest mintage first',why:''});
+var covered={};kids.concat(top==='quarters'?['quarters-keepers-low']:[]).forEach(function(k){covered[k]=1;linkIds(k).forEach(function(x){covered[x]=1})});
+listItems(top+'-front').forEach(function(it){var e=DEN_ERR_RX.test(it.label+' '+it.why);if(e){C.push(it)}else if(0){K.push(it)}});
+listItems(top+'-back').forEach(function(it){L.push(it)});
+function rows(arr,tag){var out=[],s2={};arr.forEach(function(it){var key=it.href+'|'+it.label;if(s2[key])return;s2[key]=1;out.push(bucketRow(it.href,it.label,'',it.why))});return out}
+C.sort(byYear);L.sort(byYear);
+var rules=DEN_RULES[top]||[];
+var kb='<details class="kbk bk-keep" open><summary><b>Keepers</b></summary><div class=klb>'+ruleLines(rules)+rows(K).join('')+'</div></details>';
+return '<div class="kls k3 d3">'+kb+bucket('Common errors','bk-com',rows(C),true)+bucket('Longshots','bk-long',rows(L),true)+'</div>'}
+function consolidateDenom(el,d){
+var top=el.id;if(['cents','nickels','dimes','quarters','halves','dollars'].indexOf(top)<0||!D||d.querySelector('.d3'))return;
+var w=document.createElement('div');w.innerHTML=denomBlock(top);var blk=w.firstChild;
+var q=d.querySelector(':scope>details#'+top+'-quick');
+if(q)d.insertBefore(blk,q);else d.appendChild(blk);
+var more=document.createElement('details');more.className='kmore';more.innerHTML='<summary>More notes: quick sort and keeper details</summary>';
+var mb=document.createElement('div');mb.className='b';more.appendChild(mb);
+[top+'-quick',top+'-front',top+'-keepers',top+'-back'].forEach(function(id){var n=d.querySelector(':scope>details#'+id);if(n)mb.appendChild(n)});
+blk.parentNode.insertBefore(more,blk.nextSibling)}
+function openDomAncestors(el){for(var a=el.parentElement;a;a=a.parentElement){if(a.tagName==='DETAILS'&&!a.open)opn(a)}}
 function markMints(root){
 if(!D)return;var ms=root.querySelectorAll('details.m');
 for(var i=0;i<ms.length;i++){var m=ms[i];if(m.dataset.mk)continue;m.dataset.mk=1;var ci=cardInfo(m.id,mintLabel(m.id,D.p[m.id])),s=m.querySelector(':scope>summary');if(!s)continue;
 var mt=s.querySelector('.mt');
 if(mt){if(ci.kd)mt.insertAdjacentHTML('beforeend','<span class="mb mk">★ Key date</span>');if(ci.kp)mt.insertAdjacentHTML('beforeend','<span class=mb>Keeper</span>')}
 if(ci.errs.length){m.classList.add('mx');s.insertAdjacentHTML('beforeend','<span class=me><b>Error:</b> '+esc2(ci.errs.join(' · '))+'</span>')}}}
-function fill(el){if(!D||el.dataset.f)return;var h=D.b[el.id];if(h==null)return;el.dataset.f=1;var d=document.createElement('div');d.className='b';d.innerHTML=h;imgs(d);el.appendChild(d);notes(d);addKeeperList(el,d)}
+function fill(el){if(!D||el.dataset.f)return;var h=D.b[el.id];if(h==null)return;el.dataset.f=1;var d=document.createElement('div');d.className='b';d.innerHTML=h;imgs(d);el.appendChild(d);notes(d);addKeeperList(el,d);consolidateDenom(el,d)}
 function selY(b,keep){var g=b.parentElement,old=g.querySelector(':scope>.yp');
 if(old&&old.dataset.y===b.id){if(keep)return;old.remove();b.classList.remove('on');b.setAttribute('aria-expanded','false');return}
 if(old){old.remove();var o=g.querySelector(':scope>.yb.on');if(o){o.classList.remove('on');o.setAttribute('aria-expanded','false')}}
@@ -219,7 +349,7 @@ document.addEventListener('toggle',function(e){var d=e.target;if(d.tagName==='DE
 function hideRes(){$('res').style.display='none'}
 function go(id){return ready.then(function(){if(!D)return false;var ch=[],k=id;while(k){ch.unshift(k);k=D.p[k]}var el=null;
 for(var i=0;i<ch.length;i++){el=$(ch[i]);if(!el)return false;if(el.tagName==='DETAILS')opn(el);else if(el.classList.contains('yb'))selY(el,true)}
-if(!el)return false;var t=el;if(el.classList.contains('yb'))t=el.parentElement.querySelector(':scope>.yp')||el;function scrl(){var y=t.getBoundingClientRect().top+window.scrollY-72;window.scrollTo(0,Math.max(0,y))}scrl();requestAnimationFrame(function(){requestAnimationFrame(scrl)});setTimeout(scrl,280);t.classList.add('hit');setTimeout(function(){t.classList.remove('hit')},2200);return true})}
+if(!el)return false;var t=el;if(el.classList.contains('yb'))t=el.parentElement.querySelector(':scope>.yp')||el;function scrl(){var y=t.getBoundingClientRect().top+window.scrollY-72;window.scrollTo(0,Math.max(0,y))}scrl();requestAnimationFrame(function(){requestAnimationFrame(scrl)});setTimeout(scrl,280);openDomAncestors(t);t.classList.add('hit');setTimeout(function(){t.classList.remove('hit')},2200);return true})}
 window.coinGo=go;
 document.addEventListener('click',function(e){var a=e.target.closest('a[href]');if(!a)return;var h=a.getAttribute('href');
 if(h.charAt(0)==='#'){e.preventDefault();var id=decodeURIComponent(h.slice(1));hideRes();go(id).then(function(ok){if(ok)history.replaceState(null,'',h)})}});
