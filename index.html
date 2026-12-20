@@ -1,4 +1,4 @@
-<!doctype html><html lang=en><head><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><meta name=theme-color content='#fbf8f1'><link rel=manifest href=manifest.webmanifest><link rel=icon href=icon-192.png><link rel=apple-touch-icon href=icon-192.png><meta name=apple-mobile-web-app-capable content=yes><meta name=apple-mobile-web-app-title content='Coin Reference'><title>Coin Hunting Reference, version 4.1</title><style>
+<!doctype html><html lang=en><head><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><meta name=theme-color content='#fbf8f1'><link rel=manifest href=manifest.webmanifest><link rel=icon href=icon-192.png><link rel=apple-touch-icon href=icon-192.png><meta name=apple-mobile-web-app-capable content=yes><meta name=apple-mobile-web-app-title content='Coin Reference'><title>Coin Hunting Reference, version 4.2</title><style>
 :root{color-scheme:light dark;--card:#fff;--hit:#fff3c4;--ink2:#3b372f;--edge:#b9ae98;--ink:#1d1b17;--muted:#6b655a;--rule:#d9d2c3;--paper:#fbf8f1;--cents:#8a4b22;--nickels:#55606a;--dimes:#2c5a87;--quarters:#2d6a45;--halves:#5d3f7c;--dollars:#86661a;--keepers:#9b2c2c;--tools:#4a4a4a}
 *{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
 body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.45 Georgia,"Noto Serif","PT Serif",serif;font-weight:400;font-variant-numeric:tabular-nums}
@@ -139,7 +139,11 @@ details[open]::details-content{height:auto;opacity:1}
 .k2009{margin:6px 0 2px}.k2009>summary{font-size:.95rem;min-height:40px}.stash[hidden]{display:none!important}
 .kmore{margin:4px 0 8px}
 .kmore>summary{font-size:.86rem;color:var(--muted);min-height:40px}
-</style></head><body><main><div class=top><h1>Coin Hunting Reference</h1><p class=sm>Roll hunting and metal detecting reference.</p><p class=sm>Version 4.1, updated December 20, 2026. This replaces every earlier version.</p></div><div class=sr><div class=bar><input id=q type=search placeholder='Search date, mint mark' autocomplete=off aria-label='Search'><span class=vb title='Site version'>v4.1</span><button id=ca type=button>Close all</button></div><div id=res></div></div><div id=app><details class='t t-tools' id=start><summary><h2>Start here</h2><i class=ct>how to use, reference, logs</i></summary></details><details class='t t-cents' id=cents><summary><h2>Cents (pennies)</h2><i class=ct>9 series · 237 years</i></summary></details><details class='t t-nickels' id=nickels><summary><h2>Nickels</h2><i class=ct>5 series · 160 years</i></summary></details><details class='t t-dimes' id=dimes><summary><h2>Dimes</h2><i class=ct>7 series · 219 years</i></summary></details><details class='t t-quarters' id=quarters><summary><h2>Quarters</h2><i class=ct>9 series · 212 years</i></summary></details><details class='t t-halves' id=halves><summary><h2>Half dollars</h2><i class=ct>7 series · 174 years</i></summary></details><details class='t t-dollars' id=dollars><summary><h2>Dollars</h2><i class=ct>7 series · 100 years</i></summary></details></div><noscript><p>This file needs JavaScript to open its sections.</p></noscript></main><button id=totop type=button aria-label='Back to top'>Top ↑</button><script>
+.bk-grade>summary b{color:var(--c,var(--ink))}
+.glw{padding:2px 6px 8px}.glp{padding:0 2px}.glh{font-size:.95rem;font-weight:700;margin:8px 0 2px;color:var(--c,var(--ink))}
+.gln{font-size:.84rem;color:var(--muted);margin:2px 0 4px}.glp figure{margin:8px 0 10px}.glp figure img{width:100%}
+.glp .c{margin:8px 0}.glp .l{font-size:.95rem}.glf{font-size:.8rem;color:var(--muted);margin:8px 0 0}.glf a{padding:4px 0;display:inline-block}
+</style></head><body><main><div class=top><h1>Coin Hunting Reference</h1><p class=sm>Roll hunting and metal detecting reference.</p><p class=sm>Version 4.2, updated December 20, 2026. This replaces every earlier version.</p></div><div class=sr><div class=bar><input id=q type=search placeholder='Search date, mint mark' autocomplete=off aria-label='Search'><span class=vb title='Site version'>v4.2</span><button id=ca type=button>Close all</button></div><div id=res></div></div><div id=app><details class='t t-tools' id=start><summary><h2>Start here</h2><i class=ct>how to use, reference, logs</i></summary></details><details class='t t-cents' id=cents><summary><h2>Cents (pennies)</h2><i class=ct>9 series · 237 years</i></summary></details><details class='t t-nickels' id=nickels><summary><h2>Nickels</h2><i class=ct>5 series · 160 years</i></summary></details><details class='t t-dimes' id=dimes><summary><h2>Dimes</h2><i class=ct>7 series · 219 years</i></summary></details><details class='t t-quarters' id=quarters><summary><h2>Quarters</h2><i class=ct>9 series · 212 years</i></summary></details><details class='t t-halves' id=halves><summary><h2>Half dollars</h2><i class=ct>7 series · 174 years</i></summary></details><details class='t t-dollars' id=dollars><summary><h2>Dollars</h2><i class=ct>7 series · 100 years</i></summary></details></div><noscript><p>This file needs JavaScript to open its sections.</p></noscript></main><button id=totop type=button aria-label='Back to top'>Top ↑</button><script>
 (function(){
 var D,$=function(i){return document.getElementById(i)},z=$('z');
 var LB=[3,4,5,6,7,8,9,10,11,13,15,17,19,23,27,31,35,43,51,59,67,83,99,115,131,163,195,227,258],LE=[0,0,0,0,0,0,0,0,1,1,1,1,2,2,2,2,3,3,3,3,4,4,4,4,5,5,5,5,0],
@@ -223,6 +227,70 @@ function addKeeperList(el,d){if(!D||!D.b[el.id]||D.b[el.id].indexOf('<div class=
 if(!d.querySelector('.kls')){var sb=seriesBlock(el.id);if(sb){var w=document.createElement('div');w.innerHTML=sb;d.insertBefore(w.firstChild,d.firstChild)}}
 var bs=d.querySelectorAll('button.yb');for(var i=0;i<bs.length;i++)markYearBtn(bs[i])}
 
+// ---- Grade photos inside each coin series (v4.2, Dec 20, 2026) ----
+var SERIES_GRADES={
+'cents-elc':[['dbc','','Grade photos shown: Draped Bust large cents. The other early large cent types (Flowing Hair, Liberty Cap, Classic Head) wear the same way.']],
+'cents-cor':[['cor']],
+'cents-brc':[['brc']],
+'cents-fe':[['fe']],
+'cents-ind':[['ind']],
+'cents-wht':[['wht','Lincoln Wheat cents'],['steel','1943 steel cents']],
+'cents-mem':[['mem']],
+'keepers':[['mem','','Grade photos shown: Lincoln Memorial cents. The 2009 Bicentennial cents keep Lincoln on the front and wear the same way.']],
+'cents-shc':[['mem','','Grade photos shown: Lincoln Memorial cents. Union Shield cents keep the same Lincoln portrait, so the wear on his face is judged the same way.']],
+'cents-c26':[['mem','','Grade photos shown: Lincoln Memorial cents. 2026 cents keep the same Lincoln portrait, so the wear on his face is judged the same way.']],
+'nickels-shn':[['shn']],
+'nickels-lib':[['lib']],
+'nickels-buf':[['buf']],
+'nickels-jef':[['jef']],
+'nickels-n26':[['jef','','Grade photos shown: Jefferson nickels. The 2026 nickel keeps Jefferson on the front, so the wear on his face is judged the same way.']],
+'dimes-dbd':[['dbd']],
+'dimes-cbd':[['cbd']],
+'dimes-sld':[['sld']],
+'dimes-bad':[['bad']],
+'dimes-mer':[['mer']],
+'dimes-roo':[['roo']],
+'dimes-d26':[['roo','','Grade photos shown: Roosevelt dimes. The 2026 Emerging Liberty dime is a one-year design; use these photos as a guide to how wear shows.']],
+'quarters-dbq':[['dbq']],
+'quarters-cbq':[['cbq']],
+'quarters-slq':[['slq']],
+'quarters-baq':[['baq']],
+'quarters-stq':[['stq']],
+'quarters-waq':[['waqs','Washington quarters, silver (1932 to 1964)'],['waqc','Washington quarters, clad eagle back (1965 to 1998)']],
+'quarters-stt':[['stt']],
+'quarters-atb':[['atb']],
+'quarters-mod':[['waqc','','Grade photos shown: clad Washington quarters. The 2021 to 2026 quarters (Crossing the Delaware, American Women, Semiquincentennial) keep Washington on the front, so the wear on his face is judged the same way.']],
+'halves-ehh':[['ehh']],
+'halves-cbh':[['cbh']],
+'halves-slh':[['slh']],
+'halves-brh':[['brh']],
+'halves-wlh':[['wlh']],
+'halves-frh':[['frh']],
+'halves-ken':[['ken']],
+'dollars-ehd':[['ehd']],
+'dollars-gsd':[['gsd']],
+'dollars-trd':[['trd']],
+'dollars-mor':[['mor']],
+'dollars-pea':[['pea']],
+'dollars-ike':[['ike','Eisenhower dollars'],['sba','Susan B. Anthony dollars']],
+'dollars-gld':[['sac','','Grade photos shown: Sacagawea and Native American dollars. Presidential dollars are the same golden dollar size and metal, so wear shows the same way.']]
+};
+function gradeRow(sid){
+var L=SERIES_GRADES[sid];if(!L||!D)return '';
+var photos=0,any=false;L.forEach(function(x){var h=D.b['ref-ladder-'+x[0]];if(h!=null){any=true;photos+=(h.match(/<figure/g)||[]).length}});
+if(!any)return '';
+var ct=L.length>1?L.length+' sets · G-4 to MS-65':'G-4 to MS-65 · '+photos+' photo'+(photos!=1?'s':'');
+return '<details class="kbk bk-grade" data-sid="'+sid+'">\n<summary>\n<b>Grade photos</b><i class=ct>'+ct+'</i></summary>\n<div class=glw></div>\n</details>'}
+function fillGrade(d){
+if(d.dataset.gl||!D)return;d.dataset.gl=1;
+var sid=d.dataset.sid,L=SERIES_GRADES[sid]||[],h='';
+L.forEach(function(x){var b=D.b['ref-ladder-'+x[0]];if(b==null)return;
+var c=b.replace(/\sid=(?:"[^"]*"|'[^']*'|[^\s>]+)/g,'').replace(/<img /g,'<img loading=lazy ');
+if(x[1])h+='<div class=glh>'+x[1]+'</div>';
+if(x[2])h+='<p class=gln>'+x[2]+'</p>';
+h+='<div class=glp>'+c+'</div>'});
+h+='<p class=glf>Real coins certified at each grade. <a href="#ref-ladders">All grade ladders</a></p>';
+var w=d.querySelector('.glw');w.innerHTML=h;imgs(w)}
 // ---- Keepers / Common errors / Longshots block (Dec 20, 2026 follow-up) ----
 var ROLL_FIRST=1934;
 var LONG_RX=/bronze|steel cent|planchet|mule|restr|no d\b|three[- ]legged|wrong/i;
@@ -296,7 +364,7 @@ var rules=SERIES_RULES[sid]||[];
 var kb='';
 if(K.length||rules.length){kb='<details class="kbk bk-keep"><summary><b>Keepers</b>'+(K.length+rules.length?'<i class=ct>'+(K.length+rules.length)+'</i>':'')+'</summary><div class=klb>'+(rules.length?'<ul class="krl krl2">'+rules.map(function(x){return '<li>'+x+'</li>'}).join('')+'</ul>':'')+K.join('')+'</div></details>'}
 C.sort(rowYear);L.sort(rowYear);
-var inner=kb+bucket('Common errors','bk-com',C,false)+bucket('Longshots','bk-long',L,false);
+var inner=kb+bucket('Common errors','bk-com',C,false)+bucket('Longshots','bk-long',L,false)+gradeRow(sid);
 if(!inner)return '';
 return '<div class="kls k3">'+inner+'</div>'}
 function rowYear(a,b){function y(h){var m=h.match(/<span class=klm>([^<]*)/);var t=m?m[1]:'';var r=t.match(/(\d{4})/);if(r)return +r[1];var hh=h.match(/href="#([^"]+)"/);r=hh&&hh[1].match(/(\d{4})/);return r?+r[1]:0}return y(a)-y(b)}
@@ -367,7 +435,7 @@ var h=D.b[b.id];if(h==null)return;var p=document.createElement('div');p.classNam
 var bs=g.querySelectorAll(':scope>.yb'),nx=null,i=[].indexOf.call(bs,b);for(i=i+1;i<bs.length;i++){if(bs[i].offsetTop>b.offsetTop){nx=bs[i];break}}
 g.insertBefore(p,nx)}
 function opn(el){el.open=true;fill(el)}
-document.addEventListener('toggle',function(e){var d=e.target;if(d.tagName==='DETAILS'&&d.open)ready.then(function(){fill(d)})},true);
+document.addEventListener('toggle',function(e){var d=e.target;if(d.tagName==='DETAILS'&&d.open)ready.then(function(){fill(d);if(d.classList.contains('bk-grade'))fillGrade(d)})},true);
 function hideRes(){$('res').style.display='none'}
 function go(id){return ready.then(function(){if(!D)return false;var ch=[],k=id;while(k){ch.unshift(k);k=D.p[k]}var el=null;
 for(var i=0;i<ch.length;i++){el=$(ch[i]);if(!el)return false;if(el.tagName==='DETAILS')opn(el);else if(el.classList.contains('yb'))selY(el,true)}
