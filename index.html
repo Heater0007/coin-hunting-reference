@@ -1,4 +1,4 @@
-<!doctype html><html lang=en><head><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><meta name=theme-color content='#fbf8f1'><link rel=manifest href=manifest.webmanifest><link rel=icon href=icon-192.png><link rel=apple-touch-icon href=icon-192.png><meta name=apple-mobile-web-app-capable content=yes><meta name=apple-mobile-web-app-title content='Coin Reference'><title>Coin Hunting Reference, version 3.6</title><style>
+<!doctype html><html lang=en><head><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><meta name=theme-color content='#fbf8f1'><link rel=manifest href=manifest.webmanifest><link rel=icon href=icon-192.png><link rel=apple-touch-icon href=icon-192.png><meta name=apple-mobile-web-app-capable content=yes><meta name=apple-mobile-web-app-title content='Coin Reference'><title>Coin Hunting Reference, version 3.8</title><style>
 :root{color-scheme:light dark;--card:#fff;--hit:#fff3c4;--ink2:#3b372f;--edge:#b9ae98;--ink:#1d1b17;--muted:#6b655a;--rule:#d9d2c3;--paper:#fbf8f1;--cents:#8a4b22;--nickels:#55606a;--dimes:#2c5a87;--quarters:#2d6a45;--halves:#5d3f7c;--dollars:#86661a;--keepers:#9b2c2c;--tools:#4a4a4a}
 *{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
 body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.45 Georgia,"Noto Serif","PT Serif",serif;font-weight:400;font-variant-numeric:tabular-nums}
@@ -98,7 +98,30 @@ details[open]::details-content{height:auto;opacity:1}
 .yp{animation:ypin .22s ease}
 @keyframes ypin{from{opacity:0;transform:translateY(-6px)}to{opacity:1;transform:none}}
 @media (prefers-reduced-motion:reduce){details::details-content{transition:none}.yp{animation:none}}
-</style></head><body><main><div class=top><h1>Coin Hunting Reference</h1><p class=sm>Roll hunting and metal detecting reference.</p><p class=sm>Version 3.6, updated December 13, 2026. This replaces every earlier version.</p></div><div class=sr><div class=bar><input id=q type=search placeholder='Search date, mint mark, error' autocomplete=off aria-label='Search'><button id=ca type=button>Close all</button></div><div id=res></div></div><div id=app><details class='t t-tools' id=start><summary><h2>Start here</h2><i class=ct>how to use, reference, logs</i></summary></details><details class='t t-cents' id=cents><summary><h2>Cents (pennies)</h2><i class=ct>9 series · 237 years</i></summary></details><details class='t t-nickels' id=nickels><summary><h2>Nickels</h2><i class=ct>5 series · 160 years</i></summary></details><details class='t t-dimes' id=dimes><summary><h2>Dimes</h2><i class=ct>7 series · 219 years</i></summary></details><details class='t t-quarters' id=quarters><summary><h2>Quarters</h2><i class=ct>9 series · 212 years</i></summary></details><details class='t t-halves' id=halves><summary><h2>Half dollars</h2><i class=ct>7 series · 174 years</i></summary></details><details class='t t-dollars' id=dollars><summary><h2>Dollars</h2><i class=ct>7 series · 100 years</i></summary></details></div><noscript><p>This file needs JavaScript to open its sections.</p></noscript></main><button id=totop type=button aria-label='Back to top'>Top ↑</button><script>
+
+.kls{margin:4px 0 10px;border:1px solid var(--rule);border-left:5px solid var(--keepers);background:var(--card)}
+.kls>summary{font-size:1rem;padding-top:8px;padding-bottom:8px}
+.kls>summary b{color:var(--keepers)}
+.kls .ct{margin-left:auto;padding-left:8px}
+.klb{padding:4px 8px 8px}
+.kln{font-size:.8rem;color:var(--muted);margin:2px 0 4px}
+.kly{margin:7px 0 2px;font-size:.82rem;font-weight:700;color:var(--muted);letter-spacing:.03em}
+.klr{display:flex;flex-wrap:wrap;align-items:baseline;gap:2px 6px;padding:7px 4px;min-height:40px;border-bottom:1px dotted var(--rule);text-decoration:none;color:var(--ink);line-height:1.3}
+.klr .klm{font-size:.95rem}
+.klr .g{font-size:.66rem;padding:0 5px}
+.kle{font-size:.84rem;color:var(--ink2)}
+.kle::before{content:"● ";font-size:.6rem;vertical-align:1px;color:var(--c,var(--ink))}
+.mb{display:inline-block;font-size:.66rem;letter-spacing:.03em;border-radius:3px;padding:0 5px;margin-left:5px;vertical-align:2px;white-space:nowrap;background:#b3261e;color:#fff;font-weight:400}
+.mb.mk{background:var(--keepers)}
+.me{flex-basis:100%;display:block;font-size:.88rem;line-height:1.3;margin-top:1px;color:var(--ink);text-align:left}
+.me b{font-weight:700}
+.me::before{content:"● ";font-size:.6rem;vertical-align:1px;color:var(--c,var(--ink))}
+.m.mx>summary{background:rgba(179,38,30,.06)}
+.yb .mb{margin-left:3px;font-size:.6rem;padding:0 3px}
+.yb .me{font-size:.78rem;margin-top:3px}
+.yb.mx,.yb.mk2{grid-column:span 2;text-align:left;padding:4px 6px}
+@media (prefers-color-scheme:dark){.mb{background:#d9483b}.m.mx>summary{background:rgba(217,72,59,.13)}}
+</style></head><body><main><div class=top><h1>Coin Hunting Reference</h1><p class=sm>Roll hunting and metal detecting reference.</p><p class=sm>Version 3.8, updated December 20, 2026. This replaces every earlier version.</p></div><div class=sr><div class=bar><input id=q type=search placeholder='Search date, mint mark, error' autocomplete=off aria-label='Search'><button id=ca type=button>Close all</button></div><div id=res></div></div><div id=app><details class='t t-tools' id=start><summary><h2>Start here</h2><i class=ct>how to use, reference, logs</i></summary></details><details class='t t-cents' id=cents><summary><h2>Cents (pennies)</h2><i class=ct>9 series · 237 years</i></summary></details><details class='t t-nickels' id=nickels><summary><h2>Nickels</h2><i class=ct>5 series · 160 years</i></summary></details><details class='t t-dimes' id=dimes><summary><h2>Dimes</h2><i class=ct>7 series · 219 years</i></summary></details><details class='t t-quarters' id=quarters><summary><h2>Quarters</h2><i class=ct>9 series · 212 years</i></summary></details><details class='t t-halves' id=halves><summary><h2>Half dollars</h2><i class=ct>7 series · 174 years</i></summary></details><details class='t t-dollars' id=dollars><summary><h2>Dollars</h2><i class=ct>7 series · 100 years</i></summary></details></div><noscript><p>This file needs JavaScript to open its sections.</p></noscript></main><button id=totop type=button aria-label='Back to top'>Top ↑</button><script>
 (function(){
 var D,$=function(i){return document.getElementById(i)},z=$('z');
 var LB=[3,4,5,6,7,8,9,10,11,13,15,17,19,23,27,31,35,43,51,59,67,83,99,115,131,163,195,227,258],LE=[0,0,0,0,0,0,0,0,1,1,1,1,2,2,2,2,3,3,3,3,4,4,4,4,5,5,5,5,0],
@@ -124,11 +147,71 @@ function imgs(d){var im=d.querySelectorAll('img[data-s]');for(var i=0;i<im.lengt
 function preload(){var L=D.pl||[],i=0;function nx(){if(i>=L.length)return;var im=new Image();im.onload=im.onerror=function(){i++;setTimeout(nx,40)};im.src=L[i]}
 if(navigator.serviceWorker){navigator.serviceWorker.register('sw.js').catch(function(){})}
 if(window.requestIdleCallback)requestIdleCallback(function(){setTimeout(nx,800)});else setTimeout(nx,1500)}
-function fill(el){if(!D||el.dataset.f)return;var h=D.b[el.id];if(h==null)return;el.dataset.f=1;var d=document.createElement('div');d.className='b';d.innerHTML=h;imgs(d);el.appendChild(d);notes(d)}
+
+// ---- Keeper lists and error names shown on mint marks (added Dec 20, 2026) ----
+function txtOf(h){var t=document.createElement('template');t.innerHTML=h;return (t.content.textContent||'').replace(/\s+/g,' ').trim()}
+function esc2(s){return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;')}
+function shortErr(s){
+s=s.replace(/:\s*what to look for\s*$/i,'');
+s=s.replace(/\s*\((?:Fivaz-Stanton|Wexler)[^)]*\)/g,'');
+s=s.replace(/,?\s*(?:Fivaz-Stanton|Wexler)(?: doubled die \w+)?(?: numbers?)?\s*\d[\d\w\/]*(?:(?:,| and)(?:\s*(?:Fivaz-Stanton numbers?)?\s*)?\d[\d\w\/]*)*/g,'');
+s=s.replace(/,?\s*Fortin [\w-]+/g,'').replace(/,?\s*W-\d+/g,'');
+s=s.replace(/^\d{4}(?:-[A-Z]{1,2}|[A-Z](?![a-z]))?(?:\/[A-Z](?![a-z]))?\s*,?\s+(?!or\b)/,'');
+s=s.replace(/\s*,\s*,/g,', ').replace(/\s+/g,' ').replace(/^[\s,;]+|[\s,;]+$/g,'');
+s=s.replace(/\bdoubled die obverse\b/gi,'DDO').replace(/\bdoubled die reverse\b/gi,'DDR').replace(/\brepunched mint ?marks?\b/gi,'RPM').replace(/\bover ?mint ?marks?\b/gi,'OMM').replace(/\bdouble die obverse\b/gi,'DDO').replace(/\bdouble die reverse\b/gi,'DDR').replace(/\bdouble die\b/gi,'doubled die');
+var parts=s.split(/,\s*/),out=[];for(var i=0;i<parts.length;i++){if(parts[i]&&out.indexOf(parts[i])<0)out.push(parts[i])}
+return out.join(', ')}
+function cleanErrs(raw,label){var lab=(label||'').toLowerCase(),out=[],seen={},i;
+for(i=0;i<raw.length;i++){var e=raw[i],s=shortErr(e);if(!s||/^\d{4}$/.test(s))s=e;
+var parts=s.split(/,\s*/).map(function(x){return x.trim()}).filter(Boolean),keep=parts.filter(function(x){return lab.indexOf(x.toLowerCase())<0});
+if(!keep.length&&parts.length)keep=[parts[parts.length-1]];
+var j=keep.join(', '),key=j.toLowerCase().replace(/[^a-z0-9]/g,'');if(!seen[key]){seen[key]=1;out.push(j)}}
+return out.filter(function(x){var xl=x.toLowerCase();return !out.some(function(y){return y!==x&&y.toLowerCase().indexOf(xl)===0})})}
+function cardInfo(id,label){
+var label=arguments[1]||'';var h=D.b[id]||'',kp=false,kd=false,bl=h.match(/<div class=bl>([\s\S]*?)<\/div>/);
+if(bl){kp=/>Keeper</.test(bl[1]);kd=/>Key date</.test(bl[1])}
+if(id.indexOf('cents-bic-2009')===0)kp=true;
+var errs=[],re=/<div class=x><div class=l>([\s\S]*?)<\/div>/g,m;
+while((m=re.exec(h))){if(m[1].indexOf('Error or variety')<0)continue;var lab=m[1].replace(/<span class='g kb[^>]*>[\s\S]*?<\/span>/g,'').replace(/<span class=g>Error or variety<\/span>/,'');errs.push(txtOf(lab))}
+var sh=cleanErrs(errs,label);
+return{kp:kp,kd:kd,errs:sh,flag:kp||kd||sh.length>0}}
+function mintLabel(id,year){
+var h=D.b[year]||'',re=new RegExp("<details class=m id="+id+"><summary>([\\s\\S]*?)</summary>"),m=h.match(re),lab='';
+if(m){var t=m[1].match(/<span class=mt>([\s\S]*?)<\/span>/);lab=txtOf(t?t[1]:m[1])}
+else{var y=h.match(/<p class=yh>([\s\S]*?)<\/p>/);lab=y?txtOf(y[1]):''}
+lab=lab.replace(/\s*\(no mint mark\)/,'').replace(/:\s*tap a mint mark$/,'').replace(/ errors and notes$/,'');
+if(/^(All mints this year|Errors for the year as a whole)$/.test(lab)){var yy=(year.match(/(\d{4})$/)||[])[1]||'';lab=yy+' '+lab.charAt(0).toLowerCase()+lab.slice(1)}
+return lab}
+function seriesYears(sid){var h=D.b[sid]||'',out=[],re=/<button type=button class='yb[^']*' id=([^ >]+)[^>]*>([\s\S]*?)<\/button>/g,m;while((m=re.exec(h)))out.push(m[1]);return out}
+function yearCards(y){var h=D.b[y]||'';if(h.indexOf('<details class=m ')>=0){var out=[],re=/<details class=m id=([^ >]+)>/g,m;while((m=re.exec(h)))out.push(m[1]);return out}return[y]}
+function keeperList(sid){
+var ys=seriesYears(sid),rows='',n=0,nk=0,nd=0,ne=0;
+for(var i=0;i<ys.length;i++){var y=ys[i],cs=yearCards(y),yr='';
+for(var j=0;j<cs.length;j++){var c=cs[j],ci=cardInfo(c,mintLabel(c,y));if(!ci.flag)continue;n++;if(ci.kp)nk++;if(ci.kd)nd++;if(ci.errs.length)ne++;
+if(!yr){yr=(y.match(/(\d{4})$/)||[])[1]||'';rows+='<div class=kly>'+yr+'</div>'}
+rows+='<a class=klr href="#'+c+'"><span class=klm>'+esc2(mintLabel(c,y))+'</span>'+(ci.kd?'<span class="g mk">Key date</span>':'')+(ci.kp?'<span class=g>Keeper</span>':'')+(ci.errs.length?'<span class=kle>'+esc2(ci.errs.join(' · '))+'</span>':'')+'</a>'}}
+var note=sid==='keepers'?'Every 2009 cent is a keeper: all four designs, Philadelphia and Denver. ':'';
+var body=n?('<p class=kln>'+note+'Tap any line to jump to that coin.</p>'+rows):'<p class=kln>No keeper, key date or error is listed for this coin.</p>';
+return '<details class=kls open><summary><b>Keeper list</b><i class=ct>'+(n?n+' coin'+(n!=1?'s':'')+' · '+nd+' key · '+nk+' keeper · '+ne+' with errors':'none listed')+'</i></summary><div class=klb>'+body+'</div></details>'}
+function markYearBtn(b){
+if(!D||b.dataset.mk)return;b.dataset.mk=1;if((D.b[b.id]||'').indexOf('<details class=m ')>=0)return;var ci=cardInfo(b.id,mintLabel(b.id,b.id));if(!ci.flag)return;
+var h='';if(ci.kd&&!b.querySelector('.kd'))h+='<span class="mb mk">★ Key date</span>';if(ci.kp)h+='<span class=mb>Keeper</span>';
+if(h){b.classList.add('mk2');b.insertAdjacentHTML('beforeend',h)}
+if(ci.errs.length){b.classList.add('mx');b.insertAdjacentHTML('beforeend','<span class=me><b>Error:</b> '+esc2(ci.errs.join(' · '))+'</span>')}}
+function addKeeperList(el,d){if(!D||!D.b[el.id]||D.b[el.id].indexOf('<div class=yg>')<0)return;
+if(!d.querySelector('.kls')){var w=document.createElement('div');w.innerHTML=keeperList(el.id);d.insertBefore(w.firstChild,d.firstChild)}
+var bs=d.querySelectorAll('button.yb');for(var i=0;i<bs.length;i++)markYearBtn(bs[i])}
+function markMints(root){
+if(!D)return;var ms=root.querySelectorAll('details.m');
+for(var i=0;i<ms.length;i++){var m=ms[i];if(m.dataset.mk)continue;m.dataset.mk=1;var ci=cardInfo(m.id,mintLabel(m.id,D.p[m.id])),s=m.querySelector(':scope>summary');if(!s)continue;
+var mt=s.querySelector('.mt');
+if(mt){if(ci.kd)mt.insertAdjacentHTML('beforeend','<span class="mb mk">★ Key date</span>');if(ci.kp)mt.insertAdjacentHTML('beforeend','<span class=mb>Keeper</span>')}
+if(ci.errs.length){m.classList.add('mx');s.insertAdjacentHTML('beforeend','<span class=me><b>Error:</b> '+esc2(ci.errs.join(' · '))+'</span>')}}}
+function fill(el){if(!D||el.dataset.f)return;var h=D.b[el.id];if(h==null)return;el.dataset.f=1;var d=document.createElement('div');d.className='b';d.innerHTML=h;imgs(d);el.appendChild(d);notes(d);addKeeperList(el,d)}
 function selY(b,keep){var g=b.parentElement,old=g.querySelector(':scope>.yp');
 if(old&&old.dataset.y===b.id){if(keep)return;old.remove();b.classList.remove('on');b.setAttribute('aria-expanded','false');return}
 if(old){old.remove();var o=g.querySelector(':scope>.yb.on');if(o){o.classList.remove('on');o.setAttribute('aria-expanded','false')}}
-var h=D.b[b.id];if(h==null)return;var p=document.createElement('div');p.className='yp';p.dataset.y=b.id;p.id=b.id+'-p';p.innerHTML=h;imgs(p);notes(p);b.classList.add('on');b.setAttribute('aria-expanded','true');
+var h=D.b[b.id];if(h==null)return;var p=document.createElement('div');p.className='yp';p.dataset.y=b.id;p.id=b.id+'-p';p.innerHTML=h;imgs(p);notes(p);markMints(p);b.classList.add('on');b.setAttribute('aria-expanded','true');
 var bs=g.querySelectorAll(':scope>.yb'),nx=null,i=[].indexOf.call(bs,b);for(i=i+1;i<bs.length;i++){if(bs[i].offsetTop>b.offsetTop){nx=bs[i];break}}
 g.insertBefore(p,nx)}
 function opn(el){el.open=true;fill(el)}
