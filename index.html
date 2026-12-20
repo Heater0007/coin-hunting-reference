@@ -143,7 +143,7 @@ details[open]::details-content{height:auto;opacity:1}
 .glw{padding:2px 6px 8px}.glp{padding:0 2px}.glh{font-size:.95rem;font-weight:700;margin:8px 0 2px;color:var(--c,var(--ink))}
 .gln{font-size:.84rem;color:var(--muted);margin:2px 0 4px}.glp figure{margin:8px 0 10px}.glp figure img{width:100%}
 .glp .c{margin:8px 0}.glp .l{font-size:.95rem}.glf{font-size:.8rem;color:var(--muted);margin:8px 0 0}.glf a{padding:4px 0;display:inline-block}
-</style></head><body><main><div class=top><h1>Coin Hunting Reference</h1><p class=sm>Roll hunting and metal detecting reference.</p><p class=sm>Version 4.2, updated December 20, 2026. This replaces every earlier version.</p></div><div class=sr><div class=bar><input id=q type=search placeholder='Search date, mint mark' autocomplete=off aria-label='Search'><span class=vb title='Site version'>v4.2</span><button id=ca type=button>Close all</button></div><div id=res></div></div><div id=app><details class='t t-tools' id=start><summary><h2>Start here</h2><i class=ct>how to use, reference, logs</i></summary></details><details class='t t-cents' id=cents><summary><h2>Cents (pennies)</h2><i class=ct>9 series · 237 years</i></summary></details><details class='t t-nickels' id=nickels><summary><h2>Nickels</h2><i class=ct>5 series · 160 years</i></summary></details><details class='t t-dimes' id=dimes><summary><h2>Dimes</h2><i class=ct>7 series · 219 years</i></summary></details><details class='t t-quarters' id=quarters><summary><h2>Quarters</h2><i class=ct>9 series · 212 years</i></summary></details><details class='t t-halves' id=halves><summary><h2>Half dollars</h2><i class=ct>7 series · 174 years</i></summary></details><details class='t t-dollars' id=dollars><summary><h2>Dollars</h2><i class=ct>7 series · 100 years</i></summary></details></div><noscript><p>This file needs JavaScript to open its sections.</p></noscript></main><button id=totop type=button aria-label='Back to top'>Top ↑</button><script>
+</style></head><body><main><div class=top><h1>Coin Hunting Reference</h1><p class=sm>Roll hunting and metal detecting reference.</p><p class=sm>Version 4.3, updated December 20, 2026. This replaces every earlier version.</p></div><div class=sr><div class=bar><input id=q type=search placeholder='Search date, mint mark' autocomplete=off aria-label='Search'><span class=vb title='Site version'>v4.3</span><button id=ca type=button>Close all</button></div><div id=res></div></div><div id=app><details class='t t-tools' id=start><summary><h2>Start here</h2><i class=ct>how to use, reference, logs</i></summary></details><details class='t t-cents' id=cents><summary><h2>Cents (pennies)</h2><i class=ct>9 series · 237 years</i></summary></details><details class='t t-nickels' id=nickels><summary><h2>Nickels</h2><i class=ct>5 series · 160 years</i></summary></details><details class='t t-dimes' id=dimes><summary><h2>Dimes</h2><i class=ct>7 series · 219 years</i></summary></details><details class='t t-quarters' id=quarters><summary><h2>Quarters</h2><i class=ct>9 series · 212 years</i></summary></details><details class='t t-halves' id=halves><summary><h2>Half dollars</h2><i class=ct>7 series · 174 years</i></summary></details><details class='t t-dollars' id=dollars><summary><h2>Dollars</h2><i class=ct>7 series · 100 years</i></summary></details></div><noscript><p>This file needs JavaScript to open its sections.</p></noscript></main><button id=totop type=button aria-label='Back to top'>Top ↑</button><script>
 (function(){
 var D,$=function(i){return document.getElementById(i)},z=$('z');
 var LB=[3,4,5,6,7,8,9,10,11,13,15,17,19,23,27,31,35,43,51,59,67,83,99,115,131,163,195,227,258],LE=[0,0,0,0,0,0,0,0,1,1,1,1,2,2,2,2,3,3,3,3,4,4,4,4,5,5,5,5,0],
@@ -227,7 +227,7 @@ function addKeeperList(el,d){if(!D||!D.b[el.id]||D.b[el.id].indexOf('<div class=
 if(!d.querySelector('.kls')){var sb=seriesBlock(el.id);if(sb){var w=document.createElement('div');w.innerHTML=sb;d.insertBefore(w.firstChild,d.firstChild)}}
 var bs=d.querySelectorAll('button.yb');for(var i=0;i<bs.length;i++)markYearBtn(bs[i])}
 
-// ---- Grade photos inside each coin series (v4.2, Dec 20, 2026) ----
+// ---- Grade photos inside each coin series (v4.2, Dec 20, 2026; PO-1 to MS-70 in v4.3) ----
 var SERIES_GRADES={
 'cents-elc':[['dbc','','Grade photos shown: Draped Bust large cents. The other early large cent types (Flowing Hair, Liberty Cap, Classic Head) wear the same way.']],
 'cents-cor':[['cor']],
@@ -279,7 +279,7 @@ function gradeRow(sid){
 var L=SERIES_GRADES[sid];if(!L||!D)return '';
 var photos=0,any=false;L.forEach(function(x){var h=D.b['ref-ladder-'+x[0]];if(h!=null){any=true;photos+=(h.match(/<figure/g)||[]).length}});
 if(!any)return '';
-var ct=L.length>1?L.length+' sets · G-4 to MS-65':'G-4 to MS-65 · '+photos+' photo'+(photos!=1?'s':'');
+var ct=L.length>1?L.length+' sets · PO-1 to MS-70':'PO-1 to MS-70 · '+photos+' photo'+(photos!=1?'s':'');
 return '<details class="kbk bk-grade" data-sid="'+sid+'">\n<summary>\n<b>Grade photos</b><i class=ct>'+ct+'</i></summary>\n<div class=glw></div>\n</details>'}
 function fillGrade(d){
 if(d.dataset.gl||!D)return;d.dataset.gl=1;
