@@ -1,4 +1,4 @@
-<!doctype html><html lang=en><head><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><meta name=theme-color content='#fbf8f1'><link rel=manifest href=manifest.webmanifest><link rel=icon href=icon-192.png><link rel=apple-touch-icon href=icon-192.png><meta name=apple-mobile-web-app-capable content=yes><meta name=apple-mobile-web-app-title content='Coin Reference'><title>Coin Hunting Reference, version 4.5</title><style>
+<!doctype html><html lang=en><head><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><meta name=theme-color content='#fbf8f1'><link rel=manifest href=manifest.webmanifest><link rel=icon href=icon-192.png><link rel=apple-touch-icon href=icon-192.png><meta name=apple-mobile-web-app-capable content=yes><meta name=apple-mobile-web-app-title content='Coin Reference'><title>Coin Hunting Reference, version 4.6</title><style>
 :root{color-scheme:light dark;--card:#fff;--hit:#fff3c4;--ink2:#3b372f;--edge:#b9ae98;--ink:#1d1b17;--muted:#6b655a;--rule:#d9d2c3;--paper:#fbf8f1;--cents:#8a4b22;--nickels:#55606a;--dimes:#2c5a87;--quarters:#2d6a45;--halves:#5d3f7c;--dollars:#86661a;--keepers:#9b2c2c;--tools:#4a4a4a}
 *{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
 body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.45 Georgia,"Noto Serif","PT Serif",serif;font-weight:400;font-variant-numeric:tabular-nums}
@@ -148,7 +148,35 @@ details[open]::details-content{height:auto;opacity:1}
 .ygv b{color:var(--c,var(--ink));font-weight:700}
 .ygr{margin:8px 0 4px;border:1px solid var(--rule);border-radius:6px;background:var(--card)}
 .ygr>summary{min-height:42px;padding:6px 8px 6px 26px;font-size:.9rem;border-bottom:0}
-</style></head><body><main><div class=top><h1>Coin Hunting Reference</h1><p class=sm>Roll hunting and metal detecting reference.</p><p class=sm>Version 4.5, updated December 20, 2026. This replaces every earlier version.</p></div><div class=sr><div class=bar><input id=q type=search placeholder='Search date, mint mark' autocomplete=off aria-label='Search'><span class=vb title='Site version'>v4.5</span><button id=ca type=button>Close all</button></div><div id=res></div></div><div id=app><details class='t t-tools' id=start><summary><h2>Start here</h2><i class=ct>how to use, reference, logs</i></summary></details><details class='t t-cents' id=cents><summary><h2>Cents (pennies)</h2><i class=ct>9 series · 237 years</i></summary></details><details class='t t-nickels' id=nickels><summary><h2>Nickels</h2><i class=ct>5 series · 160 years</i></summary></details><details class='t t-dimes' id=dimes><summary><h2>Dimes</h2><i class=ct>7 series · 219 years</i></summary></details><details class='t t-quarters' id=quarters><summary><h2>Quarters</h2><i class=ct>9 series · 212 years</i></summary></details><details class='t t-halves' id=halves><summary><h2>Half dollars</h2><i class=ct>7 series · 174 years</i></summary></details><details class='t t-dollars' id=dollars><summary><h2>Dollars</h2><i class=ct>7 series · 100 years</i></summary></details></div><noscript><p>This file needs JavaScript to open its sections.</p></noscript></main><button id=totop type=button aria-label='Back to top'>Top ↑</button><script>
+
+.ql{margin-top:6px}
+.qlr{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:5px}
+.qlf{display:block;min-width:0}.qlf.qlt{grid-column:1/-1}
+.qll{display:block;font-size:.72rem;color:var(--muted);line-height:1.2;margin:0 0 1px 2px}
+.ql select{display:block;width:100%;min-width:0;max-width:100%;font:inherit;font-size:16px;padding:6px 6px;border:1px solid var(--edge);border-radius:4px;background:var(--card);color:var(--ink);min-height:44px;text-overflow:ellipsis}
+.ql select:disabled{opacity:.55}
+.qlp{margin-top:6px;max-height:58vh;overflow:auto;overscroll-behavior:contain;background:var(--card);border:1px solid var(--rule);border-top:4px solid var(--c,var(--edge));border-radius:6px;padding:6px 8px 8px;box-shadow:0 3px 10px rgba(0,0,0,.18)}
+.qlp[hidden]{display:none}
+.qlh{display:flex;align-items:flex-start;gap:8px;position:sticky;top:-6px;background:var(--card);padding:2px 0 4px;border-bottom:1px solid var(--rule);z-index:1}
+.qlh b{flex:1;font-size:1rem;color:var(--c,var(--ink));line-height:1.3}
+.qlx{font:inherit;font-size:.9rem;min-width:44px;min-height:40px;border:1px solid var(--edge);border-radius:4px;background:var(--card);color:var(--ink);padding:4px 8px}
+.qlg{font-size:.84rem;color:var(--muted);margin:4px 0 0}
+.qlph{display:flex;gap:8px;align-items:center;margin:6px 0 2px;padding:4px;border:1px solid var(--rule);border-radius:6px}
+.qlph img{width:58%;max-width:220px;height:auto;border:1px solid var(--rule);background:#fff;flex:none}
+.qlpc{font-size:.84rem;line-height:1.3;min-width:0}.qlpc b{display:block;font-size:.95rem}
+.qlm{margin:8px 0 0;padding:6px 0 2px 8px;border-left:3px solid var(--c,var(--edge));border-top:1px dotted var(--rule)}
+.qlm.qall{border-left-style:dotted}
+.qlmt{font-size:1rem;line-height:1.35}
+.qlmt .mb{vertical-align:1px}
+.qlsel{margin:4px 0;padding:5px 8px;background:var(--hit);border-radius:4px;font-size:1rem}
+.qlsel b{font-size:1.12rem}
+.qlmi{font-size:.9rem;color:var(--ink2);margin:2px 0}
+.qlp .ygv{margin-top:4px}
+.qlv{font-size:.9rem;margin:3px 0}
+.qle{font-size:.86rem;margin:3px 0;line-height:1.3;background:rgba(21,101,192,.10);padding:3px 6px;border-radius:3px}
+.qlj{display:inline-block;padding:8px 0 4px;font-size:.9rem}
+@media (prefers-color-scheme:dark){.qle{background:rgba(134,182,234,.14)}}
+</style></head><body><main><div class=top><h1>Coin Hunting Reference</h1><p class=sm>Roll hunting and metal detecting reference.</p><p class=sm>Version 4.6, updated December 20, 2026. This replaces every earlier version.</p></div><div class=sr><div class=bar><input id=q type=search placeholder='Search date, mint mark' autocomplete=off aria-label='Search'><span class=vb title='Site version'>v4.6</span><button id=ca type=button>Close all</button></div><div id=res></div><div class=ql id=ql><div class=qlr><label class="qlf qlt"><span class=qll>Quick lookup: coin type</span><select id=qlt aria-label='Coin type'><option value=''>Pick a coin type</option></select></label><label class=qlf><span class=qll>Year</span><select id=qly aria-label='Year' disabled><option value=''>Year</option></select></label><label class=qlf><span class=qll>Grade (optional)</span><select id=qlg aria-label='Grade' disabled><option value=''>All grades</option></select></label></div><div class=qlp id=qlp hidden aria-live=polite></div></div></div><div id=app><details class='t t-tools' id=start><summary><h2>Start here</h2><i class=ct>how to use, reference, logs</i></summary></details><details class='t t-cents' id=cents><summary><h2>Cents (pennies)</h2><i class=ct>9 series · 237 years</i></summary></details><details class='t t-nickels' id=nickels><summary><h2>Nickels</h2><i class=ct>5 series · 160 years</i></summary></details><details class='t t-dimes' id=dimes><summary><h2>Dimes</h2><i class=ct>7 series · 219 years</i></summary></details><details class='t t-quarters' id=quarters><summary><h2>Quarters</h2><i class=ct>9 series · 212 years</i></summary></details><details class='t t-halves' id=halves><summary><h2>Half dollars</h2><i class=ct>7 series · 174 years</i></summary></details><details class='t t-dollars' id=dollars><summary><h2>Dollars</h2><i class=ct>7 series · 100 years</i></summary></details></div><noscript><p>This file needs JavaScript to open its sections.</p></noscript></main><button id=totop type=button aria-label='Back to top'>Top ↑</button><script>
 (function(){
 var D,$=function(i){return document.getElementById(i)},z=$('z');
 var LB=[3,4,5,6,7,8,9,10,11,13,15,17,19,23,27,31,35,43,51,59,67,83,99,115,131,163,195,227,258],LE=[0,0,0,0,0,0,0,0,1,1,1,1,2,2,2,2,3,3,3,3,4,4,4,4,5,5,5,5,0],
@@ -496,5 +524,63 @@ function ex(el){opn(el);var c=el.querySelectorAll(':scope>.b>details');for(var i
 document.addEventListener('click',function(e){var yb=e.target.closest('button.yb');if(yb){ready.then(function(){if(D)selY(yb)});return}var b=e.target.closest('button[data-a]');if(!b)return;var t=$(b.dataset.t);if(!t)return;
 ready.then(function(){if(b.dataset.a==='1'){ex(t)}else{var ds=t.querySelectorAll('details');for(var i=0;i<ds.length;i++)ds[i].open=false;t.open=true;t.scrollIntoView({block:'start'})}})});
 $('ca').addEventListener('click',function(){var ds=document.querySelectorAll('details[open]');for(var i=0;i<ds.length;i++)ds[i].open=false;var ps=document.querySelectorAll('.yp');for(i=0;i<ps.length;i++)ps[i].remove();var on=document.querySelectorAll('.yb.on');for(i=0;i<on.length;i++){on[i].classList.remove('on');on[i].setAttribute('aria-expanded','false')}window.scrollTo(0,0);hideRes()});
+// ---- Quick lookup: coin type, year, grade (v4.6, Dec 20, 2026) ----
+var QL_GROUPS=[['Cents','cents'],['Nickels','nickels'],['Dimes','dimes'],['Quarters','quarters'],['Half dollars','halves'],['Dollars','dollars']];
+var QL_NAMES={'keepers':'2009 Bicentennial cents'};
+var QL_ORDER=['PO-1','FR-2','AG-3','G-4','VG-8','F-12','VF-20','EF-40','AU-50','AU-58','MS-60','MS-61','MS-62','MS-63','MS-64','MS-65','MS-66','MS-67','MS-68','MS-69','MS-70'];
+var QL_GR=[[/\bPoor\s*1\b/i,'PO-1'],[/\bFair\s*2\b/i,'FR-2'],[/About\s*Good\s*3\b/i,'AG-3'],[/\bGood\s*4\b/i,'G-4'],[/Very\s*Good\s*8\b/i,'VG-8'],[/\bFine\s*12\b/i,'F-12'],[/Very\s*Fine\s*20\b/i,'VF-20'],[/Extremely\s*Fine\s*40\b/i,'EF-40'],[/About\s*Uncirculated\s*50\b/i,'AU-50'],[/About\s*Uncirculated\s*58\b/i,'AU-58'],[/Mint\s*State\s*60\b/i,'MS-60'],[/Mint\s*State\s*63\b/i,'MS-63'],[/Mint\s*State\s*65\b/i,'MS-65'],[/Mint\s*State\s*66\b/i,'MS-66'],[/Mint\s*State\s*67\b/i,'MS-67']];
+function qlSeries(){var out=[];QL_GROUPS.forEach(function(g){var list=[];Object.keys(D.p).forEach(function(k){if(D.p[k]===g[1]&&seriesYears(k).length)list.push(k)});
+if(g[1]==='cents'){list.sort(function(a,b){return (a==='keepers')-(b==='keepers')||seriesYears(a)[0].localeCompare(seriesYears(b)[0])||yrOf(seriesYears(a)[0])-yrOf(seriesYears(b)[0])});
+list.sort(function(a,b){var ya=yrOf(seriesYears(a)[0]),yb=yrOf(seriesYears(b)[0]);if(a==='keepers')ya=2009.5;if(b==='keepers')yb=2009.5;return ya-yb})}
+out.push([g[0],list])});return out}
+function qlName(sid){if(QL_NAMES[sid])return QL_NAMES[sid];var h=D.b[D.p[sid]]||'',a=h.indexOf(" id="+sid+">");if(a<0)return sid;var b0=h.indexOf('<summary>',a);if(b0<0)return sid;b0+=9;var e=h.indexOf('</summary>',b0);var seg=h.slice(b0,e<0?b0:e).replace(/<i class=ct>[\s\S]*$/,'');var t=txtOf(seg);return (t||sid).replace(/:\s*$/,'')}
+function qlYearLabel(yid){var sid=D.p[yid],h=D.b[sid]||'',a=h.indexOf(' id='+yid+' ');if(a<0)a=h.indexOf(' id='+yid+'>');if(a<0)return String(yrOf(yid));var st=h.lastIndexOf('<button',a),b0=h.indexOf('>',a)+1,e=h.indexOf('</button>',b0);return txtOf(h.slice(b0,e)).replace(/[\s★●]+$/,'').replace(/\s+/g,' ')||String(yrOf(yid))}
+function qlCards(yid){var cs=yearCards(yid),mints=[],all=[];cs.forEach(function(c){(/-all$/.test(c)?all:mints).push(c)});return{mints:mints.length?mints:[yid],all:all}}
+function qlRows(cid){var h=D.b[cid]||'',t=h.match(/<table class=v>([\s\S]*?)<\/table>/),out=[];if(!t)return out;
+t[1].split('<tr>').forEach(function(r){var cs=r.split('<td>');if(cs.length<3)return;out.push([txtOf(cs[1]),txtOf(cs[2]).trim()])});return out}
+function qlCode(lab){if(/\bto\b/.test(lab))return '';for(var j=0;j<QL_GR.length;j++)if(QL_GR[j][0].test(lab))return QL_GR[j][1];return ''}
+function qlGrades(cid){var o={},rows=qlRows(cid);rows.forEach(function(r){var c=qlCode(r[0]);if(c&&r[1]&&!o[c])o[c]=r[1]});return o}
+function qlYearGrades(yid){var set={};qlCards(yid).mints.forEach(function(c){var g=qlGrades(c);Object.keys(g).forEach(function(k){set[k]=1})});return QL_ORDER.filter(function(g){return set[g]})}
+function qlMintage(cid,yid){var rows=qlRows(cid),i;for(i=0;i<rows.length;i++)if(/^Mintage/.test(rows[i][0]))return rows[i][0]==='Mintage'?rows[i][1]:rows[i][0].replace(/^Mintage\s*/,'')+' '+rows[i][1];
+var h=D.b[yid]||'',m=h.match(new RegExp("<details class=m id="+cid+"><summary>[\s\S]*?<span class=ms>([\s\S]*?)</span>"));if(m){var s=txtOf(m[1]).split(' · ')[0];if(/Mintage|^\d/.test(s)&&!/error|note/.test(s))return s.replace(/^Mintage\s*/,'')}
+return ''}
+function qlSummary(cid,yid){var h=D.b[yid]||'',m=h.match(new RegExp("<details class=m id="+cid+"><summary>[\s\S]*?<span class=ms>([\s\S]*?)</span>"));if(!m)return '';var p=txtOf(m[1]).split(' · ');return p.length>1?p.slice(1).join(' · '):''}
+function qlErrors(cid,label){var h=D.b[cid]||'',out=[],re=/<div class=x><div class=l>([\s\S]*?)<\/div>([\s\S]*?)(?=<div class=x>|<div class=k|$)/g,m;
+while((m=re.exec(h))){if(m[1].indexOf('Error or variety')<0)continue;var lab=m[1].replace(/<span class='g kb[^>]*>[\s\S]*?<\/span>/g,'').replace(/<span class=g>Error or variety<\/span>/,'');
+var nm=cleanErrs([txtOf(lab)],label)[0]||txtOf(lab),w=m[2].match(/<p class=ev>([\s\S]*?)<\/p>/),val=w?txtOf(w[1]).replace(/^Worth:\s*/,''):'';
+out.push({n:nm,v:val})}
+return out}
+function qlPhoto(sid,yid,grade){var L=yearLadders(sid,yid);if(!L.length)return null;var h=D.b['ref-ladder-'+L[0][0]]||'',re=/<figure>([\s\S]*?)<\/figure>/g,m;
+while((m=re.exec(h))){var g=m[1].match(/<b>([^<]+)<\/b>/);if(g&&g[1]===grade){var src=(m[1].match(/data-s="([^"]+)"/)||[])[1],alt=(m[1].match(/alt="([^"]*)"/)||[])[1]||'',coin=(txtOf(m[1]).match(/Coin shown:\s*([^.]+(?:\.[^.]*)?)\.\s*Photo/)||[])[1]||'';return src?{src:src,alt:alt,coin:coin,lad:L[0][1]||''}:null}}
+return null}
+function qlFillTypes(){var s=$('qlt');if(!D||s.dataset.f)return;s.dataset.f=1;var h='<option value="">Pick a coin type</option>';
+qlSeries().forEach(function(g){h+='<optgroup label="'+esc2(g[0])+'">';g[1].forEach(function(sid){h+='<option value="'+sid+'">'+esc2(qlName(sid))+'</option>'});h+='</optgroup>'});s.innerHTML=h}
+function qlResetYears(){var y=$('qly'),g=$('qlg');y.innerHTML='<option value="">Year</option>';y.disabled=true;g.innerHTML='<option value="">All grades</option>';g.disabled=true}
+function qlTypeChange(){var sid=$('qlt').value,y=$('qly');qlResetYears();qlHide();if(!sid)return;var h='<option value="">Pick a year</option>';
+seriesYears(sid).forEach(function(id){h+='<option value="'+id+'">'+esc2(qlYearLabel(id))+'</option>'});y.innerHTML=h;y.disabled=false}
+function qlYearChange(){var yid=$('qly').value,g=$('qlg');g.innerHTML='<option value="">All grades</option>';g.disabled=true;if(!yid){qlHide();return}
+var gs=qlYearGrades(yid);if(gs.length){g.innerHTML='<option value="">All grades</option>'+gs.map(function(x){return '<option value="'+x+'">'+x+'</option>'}).join('');g.disabled=false}else g.innerHTML='<option value="">No grade breakdown</option>';
+qlRender()}
+function qlHide(){var p=$('qlp');p.hidden=true;p.innerHTML=''}
+function qlClear(){var t=$('qlt');t.value='';qlResetYears();qlHide()}
+function qlRender(){var sid=$('qlt').value,yid=$('qly').value,grade=$('qlg').value,p=$('qlp');if(!D||!sid||!yid){qlHide();return}
+var cc=qlCards(yid),den=sid.split('-')[0],h='<div class=qlh><b>'+esc2(qlName(sid))+': '+esc2(qlYearLabel(yid))+(grade?' · '+grade:'')+'</b><button type=button class=qlx id=qlx aria-label="Close lookup result">✕ Clear</button></div>';
+h+='<p class=qlg>'+cc.mints.length+' mint mark'+(cc.mints.length!=1?'s or varieties':'')+(grade?' · showing '+grade+' first':'')+'</p>';
+if(grade){var ph=qlPhoto(sid,yid,grade);if(ph)h+='<div class=qlph><img data-s="'+ph.src+'" alt="'+esc2(ph.alt)+'" decoding=async><div class=qlpc><b>'+grade+'</b>Certified grade photo'+(ph.coin?'<br>'+esc2(ph.coin):'')+'</div></div>';
+else h+='<p class=qlg>No certified '+grade+' photo for this coin type yet.</p>'}
+function card(c,isAll){var lab=mintLabel(c,yid),ci=cardInfo(c,lab),gs=qlGrades(c),pills=gradeValuesHtml(c),s='<div class="qlm'+(isAll?' qall':'')+'"><div class=qlmt>'+esc2(lab)+(ci.kd?'<span class="mb mk">★ Key date</span>':'')+(ci.kp?'<span class=mb>Keeper</span>':'')+'</div>';
+if(grade&&!isAll){s+='<div class=qlsel>'+(gs[grade]?'<b>'+grade+': '+esc2(gs[grade])+'</b>':grade+': no separate '+grade+' price listed')+'</div>'}
+if(!isAll){var mi=qlMintage(c,yid);s+='<div class=qlmi>Mintage: '+esc2(mi||'not listed')+'</div>'}
+if(pills&&Object.keys(gs).length)s+=pills;else if(!isAll){var rows=qlRows(c).filter(function(r){return !/^Mintage/.test(r[0])&&r[0]!=='Also'&&r[0]!=='Note'});
+if(rows.length)s+='<div class=qlv>'+rows.map(function(r){return esc2(r[0])+': <b>'+esc2(r[1])+'</b>'}).join('<br>')+'</div>';else{var sm=qlSummary(c,yid);if(sm)s+='<div class=qlv>'+esc2(sm)+'</div>'}}
+qlErrors(c,lab).forEach(function(e){s+='<div class=qle><b>Error:</b> '+esc2(e.n)+(e.v?' · '+esc2(e.v):'')+'</div>'});
+s+='<a class=qlj href="#'+c+'">Jump to full entry →</a></div>';return s}
+cc.mints.forEach(function(c){h+=card(c,false)});cc.all.forEach(function(c){if(qlErrors(c,mintLabel(c,yid)).length)h+=card(c,true)});
+p.className='qlp t-'+den;p.innerHTML=h;p.hidden=false;p.scrollTop=0;imgs(p)}
+function qlInit(){ready.then(function(){if(!D)return;qlFillTypes();
+$('qlt').addEventListener('change',qlTypeChange);$('qly').addEventListener('change',qlYearChange);$('qlg').addEventListener('change',qlRender);
+$('qlp').addEventListener('click',function(e){if(e.target.closest('#qlx')){qlClear();return}if(e.target.closest('a[href^="#"]'))qlHide()});
+$('ca').addEventListener('click',qlClear)})}
+qlInit();
 })();
 </script></body></html>
