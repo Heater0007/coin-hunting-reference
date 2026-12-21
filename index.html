@@ -1,4 +1,4 @@
-<!doctype html><html lang=en><head><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><meta name=theme-color content='#fbf8f1'><link rel=manifest href=manifest.webmanifest><link rel=icon href=icon-192.png><link rel=apple-touch-icon href=icon-192.png><meta name=apple-mobile-web-app-capable content=yes><meta name=apple-mobile-web-app-title content='Coin Reference'><title>Coin Hunting Reference, version 4.2</title><style>
+<!doctype html><html lang=en><head><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><meta name=theme-color content='#fbf8f1'><link rel=manifest href=manifest.webmanifest><link rel=icon href=icon-192.png><link rel=apple-touch-icon href=icon-192.png><meta name=apple-mobile-web-app-capable content=yes><meta name=apple-mobile-web-app-title content='Coin Reference'><title>Coin Hunting Reference, version 4.4</title><style>
 :root{color-scheme:light dark;--card:#fff;--hit:#fff3c4;--ink2:#3b372f;--edge:#b9ae98;--ink:#1d1b17;--muted:#6b655a;--rule:#d9d2c3;--paper:#fbf8f1;--cents:#8a4b22;--nickels:#55606a;--dimes:#2c5a87;--quarters:#2d6a45;--halves:#5d3f7c;--dollars:#86661a;--keepers:#9b2c2c;--tools:#4a4a4a}
 *{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
 body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.45 Georgia,"Noto Serif","PT Serif",serif;font-weight:400;font-variant-numeric:tabular-nums}
@@ -143,7 +143,12 @@ details[open]::details-content{height:auto;opacity:1}
 .glw{padding:2px 6px 8px}.glp{padding:0 2px}.glh{font-size:.95rem;font-weight:700;margin:8px 0 2px;color:var(--c,var(--ink))}
 .gln{font-size:.84rem;color:var(--muted);margin:2px 0 4px}.glp figure{margin:8px 0 10px}.glp figure img{width:100%}
 .glp .c{margin:8px 0}.glp .l{font-size:.95rem}.glf{font-size:.8rem;color:var(--muted);margin:8px 0 0}.glf a{padding:4px 0;display:inline-block}
-</style></head><body><main><div class=top><h1>Coin Hunting Reference</h1><p class=sm>Roll hunting and metal detecting reference.</p><p class=sm>Version 4.3, updated December 20, 2026. This replaces every earlier version.</p></div><div class=sr><div class=bar><input id=q type=search placeholder='Search date, mint mark' autocomplete=off aria-label='Search'><span class=vb title='Site version'>v4.3</span><button id=ca type=button>Close all</button></div><div id=res></div></div><div id=app><details class='t t-tools' id=start><summary><h2>Start here</h2><i class=ct>how to use, reference, logs</i></summary></details><details class='t t-cents' id=cents><summary><h2>Cents (pennies)</h2><i class=ct>9 series · 237 years</i></summary></details><details class='t t-nickels' id=nickels><summary><h2>Nickels</h2><i class=ct>5 series · 160 years</i></summary></details><details class='t t-dimes' id=dimes><summary><h2>Dimes</h2><i class=ct>7 series · 219 years</i></summary></details><details class='t t-quarters' id=quarters><summary><h2>Quarters</h2><i class=ct>9 series · 212 years</i></summary></details><details class='t t-halves' id=halves><summary><h2>Half dollars</h2><i class=ct>7 series · 174 years</i></summary></details><details class='t t-dollars' id=dollars><summary><h2>Dollars</h2><i class=ct>7 series · 100 years</i></summary></details></div><noscript><p>This file needs JavaScript to open its sections.</p></noscript></main><button id=totop type=button aria-label='Back to top'>Top ↑</button><script>
+.ygv{flex-basis:100%;display:flex;flex-wrap:wrap;gap:4px;margin-top:4px}
+.ygv span{font-size:.76rem;line-height:1.2;padding:2px 5px;border:1px solid var(--rule);border-radius:4px;background:var(--paper);color:var(--ink2);white-space:nowrap}
+.ygv b{color:var(--c,var(--ink));font-weight:700}
+.ygr{margin:8px 0 4px;border:1px solid var(--rule);border-radius:6px;background:var(--card)}
+.ygr>summary{min-height:42px;padding:6px 8px 6px 26px;font-size:.9rem;border-bottom:0}
+</style></head><body><main><div class=top><h1>Coin Hunting Reference</h1><p class=sm>Roll hunting and metal detecting reference.</p><p class=sm>Version 4.4, updated December 20, 2026. This replaces every earlier version.</p></div><div class=sr><div class=bar><input id=q type=search placeholder='Search date, mint mark' autocomplete=off aria-label='Search'><span class=vb title='Site version'>v4.4</span><button id=ca type=button>Close all</button></div><div id=res></div></div><div id=app><details class='t t-tools' id=start><summary><h2>Start here</h2><i class=ct>how to use, reference, logs</i></summary></details><details class='t t-cents' id=cents><summary><h2>Cents (pennies)</h2><i class=ct>9 series · 237 years</i></summary></details><details class='t t-nickels' id=nickels><summary><h2>Nickels</h2><i class=ct>5 series · 160 years</i></summary></details><details class='t t-dimes' id=dimes><summary><h2>Dimes</h2><i class=ct>7 series · 219 years</i></summary></details><details class='t t-quarters' id=quarters><summary><h2>Quarters</h2><i class=ct>9 series · 212 years</i></summary></details><details class='t t-halves' id=halves><summary><h2>Half dollars</h2><i class=ct>7 series · 174 years</i></summary></details><details class='t t-dollars' id=dollars><summary><h2>Dollars</h2><i class=ct>7 series · 100 years</i></summary></details></div><noscript><p>This file needs JavaScript to open its sections.</p></noscript></main><button id=totop type=button aria-label='Back to top'>Top ↑</button><script>
 (function(){
 var D,$=function(i){return document.getElementById(i)},z=$('z');
 var LB=[3,4,5,6,7,8,9,10,11,13,15,17,19,23,27,31,35,43,51,59,67,83,99,115,131,163,195,227,258],LE=[0,0,0,0,0,0,0,0,1,1,1,1,2,2,2,2,3,3,3,3,4,4,4,4,5,5,5,5,0],
@@ -281,9 +286,31 @@ var photos=0,any=false;L.forEach(function(x){var h=D.b['ref-ladder-'+x[0]];if(h!
 if(!any)return '';
 var ct=L.length>1?L.length+' sets · PO-1 to MS-70':'PO-1 to MS-70 · '+photos+' photo'+(photos!=1?'s':'');
 return '<details class="kbk bk-grade" data-sid="'+sid+'">\n<summary>\n<b>Grade photos</b><i class=ct>'+ct+'</i></summary>\n<div class=glw></div>\n</details>'}
+function yearLadders(sid,yid){
+var L=SERIES_GRADES[sid]||[];if(!yid||L.length<2)return L;
+var y=yrOf(yid);
+if(sid==='cents-wht')return y===1943?[L[1]]:[L[0]];
+if(sid==='quarters-waq')return y<=1964?[L[0]]:[L[1]];
+if(sid==='dollars-ike')return y<=1978?[L[0]]:[L[1]];
+return L}
+function yearGradeRow(sid,yid){
+var L=yearLadders(sid,yid);if(!L.length||!D)return '';
+var photos=0,any=false;L.forEach(function(x){var h=D.b['ref-ladder-'+x[0]];if(h!=null){any=true;photos+=(h.match(/<figure/g)||[]).length}});
+if(!any)return '';
+var ct=photos+' photo'+(photos!=1?'s':'');
+return '<details class="kbk bk-grade ygr" data-sid="'+sid+'" data-yid="'+yid+'"><summary><b>Grade photos (PO-1 to MS-70)</b><i class=ct>'+ct+'</i></summary><div class=glw></div></details>'}
+var GR_MAP=[[/Good\s*4\b/i,'G-4'],[/Very\s*Good\s*8\b/i,'VG-8'],[/Fine\s*12\b/i,'F-12'],[/Very\s*Fine\s*20\b/i,'VF-20'],[/Extremely\s*Fine\s*40\b/i,'EF-40'],[/About\s*Uncirculated\s*50\b/i,'AU-50'],[/About\s*Uncirculated\s*58\b/i,'AU-58'],[/Mint\s*State\s*60\b/i,'MS-60'],[/Mint\s*State\s*63\b/i,'MS-63'],[/Mint\s*State\s*65\b/i,'MS-65'],[/Mint\s*State\s*66\b/i,'MS-66'],[/Mint\s*State\s*67\b/i,'MS-67']];
+function gradeValuesHtml(cid){
+var h=D.b[cid]||'';var tm=h.match(/<table class=v>([\s\S]*?)<\/table>/);if(!tm)return '';
+var rows=tm[1].split('<tr>'),out=[];
+for(var i=0;i<rows.length;i++){var cs=rows[i].split('<td>');if(cs.length<3)continue;
+var k=txtOf(cs[1]),v=txtOf(cs[2]).trim();if(!v||v.charAt(0)!=='$')continue;
+var code='';for(var j=0;j<GR_MAP.length;j++){if(GR_MAP[j][0].test(k)){code=GR_MAP[j][1];break}}
+if(code)out.push('<span><b>'+code+'</b> '+esc2(v)+'</span>')}
+return out.length?'<span class=ygv>'+out.join('')+'</span>':''}
 function fillGrade(d){
 if(d.dataset.gl||!D)return;d.dataset.gl=1;
-var sid=d.dataset.sid,L=SERIES_GRADES[sid]||[],h='';
+var sid=d.dataset.sid,L=d.dataset.yid?yearLadders(sid,d.dataset.yid):(SERIES_GRADES[sid]||[]),h='';
 L.forEach(function(x){var b=D.b['ref-ladder-'+x[0]];if(b==null)return;
 var c=b.replace(/\sid=(?:"[^"]*"|'[^']*'|[^\s>]+)/g,'').replace(/<img /g,'<img loading=lazy ');
 if(x[1])h+='<div class=glh>'+x[1]+'</div>';
@@ -426,12 +453,13 @@ if(!D)return;var ms=root.querySelectorAll('details.m');
 for(var i=0;i<ms.length;i++){var m=ms[i];if(m.dataset.mk)continue;m.dataset.mk=1;var ci=cardInfo(m.id,mintLabel(m.id,D.p[m.id])),s=m.querySelector(':scope>summary');if(!s)continue;
 var mt=s.querySelector('.mt');
 if(mt){if(ci.kd)mt.insertAdjacentHTML('beforeend','<span class="mb mk">★ Key date</span>');if(ci.kp)mt.insertAdjacentHTML('beforeend','<span class=mb>Keeper</span>')}
-if(ci.errs.length){m.classList.add('mx');s.insertAdjacentHTML('beforeend','<span class=me><b>Error:</b> '+esc2(ci.errs.join(' · '))+'</span>')}}}
+if(ci.errs.length){m.classList.add('mx');s.insertAdjacentHTML('beforeend','<span class=me><b>Error:</b> '+esc2(ci.errs.join(' · '))+'</span>')}
+var gv=gradeValuesHtml(m.id);if(gv)s.insertAdjacentHTML('beforeend',gv)}}
 function fill(el){if(!D||el.dataset.f)return;var h=D.b[el.id];if(h==null)return;el.dataset.f=1;var d=document.createElement('div');d.className='b';d.innerHTML=h;imgs(d);el.appendChild(d);notes(d);addKeeperList(el,d);consolidateDenom(el,d)}
 function selY(b,keep){var g=b.parentElement,old=g.querySelector(':scope>.yp');
 if(old&&old.dataset.y===b.id){if(keep)return;old.remove();b.classList.remove('on');b.setAttribute('aria-expanded','false');return}
 if(old){old.remove();var o=g.querySelector(':scope>.yb.on');if(o){o.classList.remove('on');o.setAttribute('aria-expanded','false')}}
-var h=D.b[b.id];if(h==null)return;var p=document.createElement('div');p.className='yp';p.dataset.y=b.id;p.id=b.id+'-p';p.innerHTML=h;imgs(p);notes(p);markMints(p);b.classList.add('on');b.setAttribute('aria-expanded','true');
+var h=D.b[b.id];if(h==null)return;var p=document.createElement('div');p.className='yp';p.dataset.y=b.id;p.id=b.id+'-p';var yg=yearGradeRow(D.p[b.id],b.id),ki=h.indexOf('<div class=k');p.innerHTML=ki>=0?h.slice(0,ki)+yg+h.slice(ki):h+yg;imgs(p);notes(p);markMints(p);b.classList.add('on');b.setAttribute('aria-expanded','true');
 var bs=g.querySelectorAll(':scope>.yb'),nx=null,i=[].indexOf.call(bs,b);for(i=i+1;i<bs.length;i++){if(bs[i].offsetTop>b.offsetTop){nx=bs[i];break}}
 g.insertBefore(p,nx)}
 function opn(el){el.open=true;fill(el)}
