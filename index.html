@@ -1,4 +1,4 @@
-<!doctype html><html lang=en><head><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><meta name=theme-color content='#fbf8f1'><link rel=manifest href=manifest.webmanifest><link rel=icon href=icon-192.png><link rel=apple-touch-icon href=icon-192.png><meta name=apple-mobile-web-app-capable content=yes><meta name=apple-mobile-web-app-title content='Coin Reference'><title>Coin Hunting Reference, version 4.4</title><style>
+<!doctype html><html lang=en><head><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><meta name=theme-color content='#fbf8f1'><link rel=manifest href=manifest.webmanifest><link rel=icon href=icon-192.png><link rel=apple-touch-icon href=icon-192.png><meta name=apple-mobile-web-app-capable content=yes><meta name=apple-mobile-web-app-title content='Coin Reference'><title>Coin Hunting Reference, version 4.5</title><style>
 :root{color-scheme:light dark;--card:#fff;--hit:#fff3c4;--ink2:#3b372f;--edge:#b9ae98;--ink:#1d1b17;--muted:#6b655a;--rule:#d9d2c3;--paper:#fbf8f1;--cents:#8a4b22;--nickels:#55606a;--dimes:#2c5a87;--quarters:#2d6a45;--halves:#5d3f7c;--dollars:#86661a;--keepers:#9b2c2c;--tools:#4a4a4a}
 *{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
 body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.45 Georgia,"Noto Serif","PT Serif",serif;font-weight:400;font-variant-numeric:tabular-nums}
@@ -148,7 +148,7 @@ details[open]::details-content{height:auto;opacity:1}
 .ygv b{color:var(--c,var(--ink));font-weight:700}
 .ygr{margin:8px 0 4px;border:1px solid var(--rule);border-radius:6px;background:var(--card)}
 .ygr>summary{min-height:42px;padding:6px 8px 6px 26px;font-size:.9rem;border-bottom:0}
-</style></head><body><main><div class=top><h1>Coin Hunting Reference</h1><p class=sm>Roll hunting and metal detecting reference.</p><p class=sm>Version 4.4, updated December 20, 2026. This replaces every earlier version.</p></div><div class=sr><div class=bar><input id=q type=search placeholder='Search date, mint mark' autocomplete=off aria-label='Search'><span class=vb title='Site version'>v4.4</span><button id=ca type=button>Close all</button></div><div id=res></div></div><div id=app><details class='t t-tools' id=start><summary><h2>Start here</h2><i class=ct>how to use, reference, logs</i></summary></details><details class='t t-cents' id=cents><summary><h2>Cents (pennies)</h2><i class=ct>9 series · 237 years</i></summary></details><details class='t t-nickels' id=nickels><summary><h2>Nickels</h2><i class=ct>5 series · 160 years</i></summary></details><details class='t t-dimes' id=dimes><summary><h2>Dimes</h2><i class=ct>7 series · 219 years</i></summary></details><details class='t t-quarters' id=quarters><summary><h2>Quarters</h2><i class=ct>9 series · 212 years</i></summary></details><details class='t t-halves' id=halves><summary><h2>Half dollars</h2><i class=ct>7 series · 174 years</i></summary></details><details class='t t-dollars' id=dollars><summary><h2>Dollars</h2><i class=ct>7 series · 100 years</i></summary></details></div><noscript><p>This file needs JavaScript to open its sections.</p></noscript></main><button id=totop type=button aria-label='Back to top'>Top ↑</button><script>
+</style></head><body><main><div class=top><h1>Coin Hunting Reference</h1><p class=sm>Roll hunting and metal detecting reference.</p><p class=sm>Version 4.5, updated December 20, 2026. This replaces every earlier version.</p></div><div class=sr><div class=bar><input id=q type=search placeholder='Search date, mint mark' autocomplete=off aria-label='Search'><span class=vb title='Site version'>v4.5</span><button id=ca type=button>Close all</button></div><div id=res></div></div><div id=app><details class='t t-tools' id=start><summary><h2>Start here</h2><i class=ct>how to use, reference, logs</i></summary></details><details class='t t-cents' id=cents><summary><h2>Cents (pennies)</h2><i class=ct>9 series · 237 years</i></summary></details><details class='t t-nickels' id=nickels><summary><h2>Nickels</h2><i class=ct>5 series · 160 years</i></summary></details><details class='t t-dimes' id=dimes><summary><h2>Dimes</h2><i class=ct>7 series · 219 years</i></summary></details><details class='t t-quarters' id=quarters><summary><h2>Quarters</h2><i class=ct>9 series · 212 years</i></summary></details><details class='t t-halves' id=halves><summary><h2>Half dollars</h2><i class=ct>7 series · 174 years</i></summary></details><details class='t t-dollars' id=dollars><summary><h2>Dollars</h2><i class=ct>7 series · 100 years</i></summary></details></div><noscript><p>This file needs JavaScript to open its sections.</p></noscript></main><button id=totop type=button aria-label='Back to top'>Top ↑</button><script>
 (function(){
 var D,$=function(i){return document.getElementById(i)},z=$('z');
 var LB=[3,4,5,6,7,8,9,10,11,13,15,17,19,23,27,31,35,43,51,59,67,83,99,115,131,163,195,227,258],LE=[0,0,0,0,0,0,0,0,1,1,1,1,2,2,2,2,3,3,3,3,4,4,4,4,5,5,5,5,0],
@@ -352,33 +352,35 @@ var SERIES_RULES={
 'nickels-shn':['Every Shield nickel is a keeper.'],
 'nickels-lib':['Every Liberty Head (V) nickel is a keeper.'],
 'nickels-buf':['Every Buffalo nickel with a readable date is a keeper.'],
-'nickels-jef':['War nickels, 1942 to 1945: a large mint mark above Monticello means 35% silver.'],
+'nickels-jef':['War nickels, 1942 to 1945: a large mint mark above Monticello means 35% silver.','2009-P, 2009-D, 2024-P and 2024-D: low-mintage keepers.','Semi-keys: 1938-D, 1938-S, 1939-D, 1939-S, 1949-S, 1950-D, 1951-S, 1955-P, plus clean 2004-2005 Westward Journey designs.'],
 'dimes-dbd':['Every Draped Bust dime is a keeper (silver).'],
 'dimes-cbd':['Every Capped Bust dime is a keeper (silver).'],
 'dimes-sld':['Every Seated Liberty dime is a keeper (silver).'],
 'dimes-bad':['Every Barber dime is a keeper (silver).'],
 'dimes-mer':['Every Mercury dime is a keeper (silver).'],
-'dimes-roo':['1946 to 1964: 90% silver. Keep every one.'],
+'dimes-roo':['1946 to 1964: 90% silver. Keep every one.','1996-W (West Point, Mint Set only) and 2009-P/D (low mintage): keep.'],
 'quarters-dbq':['Every Draped Bust quarter is a keeper (silver).'],
 'quarters-cbq':['Every Capped Bust quarter is a keeper (silver).'],
 'quarters-slq':['Every Seated Liberty quarter is a keeper (silver).'],
 'quarters-baq':['Every Barber quarter is a keeper (silver).'],
 'quarters-stq':['Every Standing Liberty quarter is a keeper (silver).'],
 'quarters-waq':['1932 to 1964: 90% silver. Keep every one. 1776-1976-S is 40% silver.'],
-'quarters-atb':['2019-W and 2020-W (W on the front): keep.'],
+'quarters-stt':['2009 DC and U.S. Territories quarters: low-mintage recession year, keep.'],
+'quarters-atb':['2019-W and 2020-W (W on the front): keep.','Any S mint mark business-strike ATB quarter (2012-2021, NIFC) and low-mintage 2010-2012 issues: keep.'],
 'halves-ehh':['Every Flowing Hair or Draped Bust half dollar is a keeper (silver).'],
 'halves-cbh':['Every Capped Bust half dollar is a keeper (silver).'],
 'halves-slh':['Every Seated Liberty half dollar is a keeper (silver).'],
 'halves-brh':['Every Barber half dollar is a keeper (silver).'],
 'halves-wlh':['Every Walking Liberty half dollar is a keeper (90% silver).'],
 'halves-frh':['Every Franklin half dollar is a keeper (90% silver).'],
-'halves-ken':['1964: 90% silver. 1965 to 1970: 40% silver. Keep all of them.'],
+'halves-ken':['1964: 90% silver. 1965 to 1970: 40% silver. Keep all of them.','1987-P/D and all 2002 to 2020 Kennedy halves are NIFC (low mintage): keep.'],
 'dollars-ehd':['Every Flowing Hair or Draped Bust dollar is a keeper (silver).'],
 'dollars-gsd':['Every Gobrecht or Seated Liberty dollar is a keeper (silver).'],
 'dollars-trd':['Every Trade dollar is a keeper (silver).'],
 'dollars-mor':['Every Morgan dollar is a keeper (90% silver).'],
 'dollars-pea':['Every Peace dollar is a keeper (90% silver).'],
-'dollars-ike':['Eisenhower dollars weighing 24.59 g are 40% silver: keep.']
+'dollars-ike':['Eisenhower dollars weighing 24.59 g are 40% silver: keep.','1981 (NIFC) and 1999-P/D Susan B. Anthony dollars: keep.'],
+'dollars-gld':['2002 to 2008 Sacagawea and all 2012+ Presidential and Native American dollars are NIFC (low mintage): keep.']
 };
 var ALLKEEP={'cents-elc':1,'cents-cor':1,'cents-brc':1,'cents-fe':1,'cents-ind':1,'cents-wht':1,'keepers':1,'nickels-shn':1,'nickels-lib':1,'nickels-buf':1,'dimes-dbd':1,'dimes-cbd':1,'dimes-sld':1,'dimes-bad':1,'dimes-mer':1,'quarters-dbq':1,'quarters-cbq':1,'quarters-slq':1,'quarters-baq':1,'quarters-stq':1,'halves-ehh':1,'halves-cbh':1,'halves-slh':1,'halves-brh':1,'halves-wlh':1,'halves-frh':1,'dollars-ehd':1,'dollars-gsd':1,'dollars-trd':1,'dollars-mor':1,'dollars-pea':1};
 function seriesBlock(sid){
@@ -401,12 +403,12 @@ out.push({href:a[1],label:txtOf(a[2]),why:wy?txtOf(wy[1]):''})}
 return out}
 var DEN_ERR_RX=/doubled|die |ddr|ddo|\bdd|leaf|tree|rust|spitting|chip|rim|plain edge|eagle|type 2|no mint mark|a and m|small date|planchet|clad layer|over ?\d|mule/i;
 var DEN_RULES={
-cents:['Every cent dated 1958 or earlier (wheat back) is a keeper.','1943 steel cent (a magnet sticks): keep.','1982: 3.11 g is copper (keep), 2.50 g is zinc.','Keep every 2009 cent, and every 2017 cent with a P.'],
-nickels:['War nickels, 1942 to 1945: large mint mark above Monticello, 35% silver.','Keep every Buffalo nickel with a readable date.','1938-D, 1938-S, 1939-D and 1950-D: set aside.'],
-dimes:['Every dime dated 1964 or earlier is 90% silver: keep.','1949-S, 1955, 1955-D and 1955-S are the lowest-mintage silver Roosevelts.'],
-quarters:['Every quarter dated 1964 or earlier is 90% silver: keep.','1776-1976 Bicentennial quarters: keep.','2019-W and 2020-W (W on the front): keep.'],
-halves:['Every half dollar dated 1964 is 90% silver; 1965 to 1970 is 40% silver: keep.','Franklin and Walking Liberty halves: silver, keep any date.','Kennedy 2008-P, 2008-D, 2010-D, 2011-D and 2012-D: low mintage.'],
-dollars:['Morgan and Peace dollars (1935 or earlier): 90% silver, keep.','Eisenhower dollars weighing 24.59 g are 40% silver.','1999-P and 1999-D Susan B. Anthony, 2013-D Taft and Wilson: keep.']
+cents:['Every cent dated 1958 or earlier (wheat back) is a keeper.','1943 steel cent (a magnet sticks): keep.','1982: 3.11 g is copper (keep), 2.50 g is zinc.','Keep every 2009 cent, 2017-P (P under the date), 2025 (last year of the cent), and any S proof found in rolls.'],
+nickels:['War nickels, 1942 to 1945: large mint mark above Monticello, 35% silver.','Keep every Buffalo nickel with a readable date.','2009-P, 2009-D, 2024-P and 2024-D: low-mintage modern keepers.','1938-D, 1938-S, 1939-D, 1939-S, 1949-S, 1950-D, 1951-S and 1955-P (plus clean 2004-2005 Westward Journey designs and any S proof): set aside.'],
+dimes:['Every dime dated 1964 or earlier is 90% silver: keep.','1949-S, 1955, 1955-D and 1955-S are the lowest-mintage silver Roosevelts.','1996-W (West Point) and 2009-P/D (low mintage), plus any S proof: keep.'],
+quarters:['Every quarter dated 1964 or earlier is 90% silver: keep.','1776-1976 Bicentennial quarters: keep.','2019-W and 2020-W (W on the front), plus any S mint mark ATB business strike (2012-2021) or S proof: keep.','2009 DC and Territories and 2010-2012 ATB quarters (low mintage): keep.'],
+halves:['Every half dollar dated 1964 is 90% silver; 1965 to 1970 is 40% silver: keep.','Franklin and Walking Liberty halves: silver, keep any date.','1987-P/D and all 2002 to 2020 Kennedy halves are NIFC (low mintage), plus any S proof: keep.'],
+dollars:['Morgan and Peace dollars (1935 or earlier): 90% silver, keep.','Eisenhower dollars weighing 24.59 g are 40% silver.','1981 and 1999-P/D Susan B. Anthony, 2002-2008 Sacagawea, and all 2012+ Presidential and Native American dollars (NIFC), plus any S proof: keep.']
 };
 function yrKey(label,href){var t=String(label||'').replace(/1776\s*[-\u2013\u2014]\s*1976/g,'1976');var ys=(t.match(/\b1[6-9]\d\d\b|\b20\d\d\b/g)||[]).map(Number);if(ys.length)return Math.min.apply(null,ys);var h=String(href||'').replace(/1776-1976/g,'1976');var m=h.match(/(1[6-9]\d\d|20\d\d)/);return m?+m[1]:9999}
 var KEEP_START={'halves-kp-walking-liberty-halves-any-date':1916,'dollars-kp-morgan-and-peace-silver-dollars-any-date':1878,'halves-kp-franklin-halves-with-the-lowest-mintages':1948};
